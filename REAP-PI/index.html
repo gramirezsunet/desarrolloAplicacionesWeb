@@ -210,7 +210,7 @@
                     <!-- 4 KPI Cards de Participación -->
                     <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 pt-3">
                         <div class="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
-                            <span class="text-[11px] text-slate-400 uppercase font-semibold">Listado Oficial (23/11)</span>
+                            <span class="text-[11px] text-slate-400 uppercase font-semibold">Listado Oficial (07/12)</span>
                             <div class="text-2xl sm:text-3xl font-black text-white mt-0.5">19 <span class="text-xs text-slate-400 font-normal">alumnos</span></div>
                             <span class="text-[11px] text-sky-300 font-mono">100% inscritos en 0423807T</span>
                         </div>
@@ -338,7 +338,7 @@
                                 <i data-lucide="pie-chart" class="w-5 h-5 text-emerald-500"></i>
                                 <span>Distribución del Listado Oficial (19 Estudiantes)</span>
                             </h2>
-                            <p class="text-xs text-slate-500 dark:text-slate-400">Estatus de conformación de grupos y entrega de propuesta (23/11/2026)</p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400">Estatus de conformación de grupos y entrega de propuesta (Control de Estudios 07/12/2026)</p>
                         </div>
                         <span class="text-xs font-mono font-bold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">n = 19</span>
                     </div>
@@ -445,7 +445,7 @@
                             <i data-lucide="users" class="w-5 h-5 text-emerald-500"></i>
                             <span>Calificaciones Unidad 1 — Total Parcial 1 (Quiz /20 + Defensa /80)</span>
                         </h2>
-                        <p class="text-xs text-slate-500 dark:text-slate-400">19 estudiantes inscritos en 0423807T &bull; Total Parcial 1 = Promedio (Fase 1 Total + Fase 2 Total) / 2</p>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">19 estudiantes inscritos en 0423807T (Control de Estudios 07/12/2026) &bull; Total Parcial 1 = Promedio (Fase 1 Total + Fase 2 Total) / 2</p>
                     </div>
 
                     <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 no-print">
@@ -644,27 +644,27 @@
     </footer>
 
     <script>
-        // 1. Official Enrolled Roster (Control de Estudios UNET - 19 students + Quiz F1/F2 scores)
+        // 1. Official Enrolled Roster (Control de Estudios UNET 07/12/2026 - 19 students + Quiz F1/F2 scores)
         const studentRoster = [
-            { num: 1, cedula: "V31123065", name: "Aliendres Moreno Douglas Alejandro", status: "delivered", modality: "Individual", proposalId: 6, proposalName: "SIGMO-UNET", f1Quiz: 20, f2Quiz: 0, inOfficialList: true },
-            { num: 2, cedula: "V25168390", name: "Amaya Pino Maria Gabriela Alejandra", status: "pending", modality: "Sin Reportar", proposalId: null, proposalName: "Sin Grupo", f1Quiz: 0, f2Quiz: 0, inOfficialList: true },
-            { num: 3, cedula: "V27114065", name: "Arenales Zambrano Yeyner Jesus", status: "delivered", modality: "Equipo 1 (3)", proposalId: 1, proposalName: "Sistemas de Taxis", f1Quiz: 0, f2Quiz: 0, inOfficialList: true },
-            { num: 4, cedula: "V30965748", name: "Becerra Salamanca Moisés David", status: "delivered", modality: "Equipo 2 (3)", proposalId: 2, proposalName: "Transformadores", f1Quiz: 0, f2Quiz: 20, inOfficialList: true },
-            { num: 5, cedula: "V26702690", name: "Benitez Maestre Reinaldo Antonio", status: "delivered", modality: "Equipo 3 (2)", proposalId: 3, proposalName: "NexoHogar", f1Quiz: 18, f2Quiz: 20, inOfficialList: true },
-            { num: 6, cedula: "V31019515", name: "Carrillo Ortiz Kelwuin Esloyner", status: "delivered", modality: "Equipo 4 (2)", proposalId: 4, proposalName: "SITP San Cristóbal", f1Quiz: 20, f2Quiz: 20, inOfficialList: true },
-            { num: 7, cedula: "V30360964", name: "Chacón Moncada Jesús Antonio", status: "pending", modality: "Sin Reportar", proposalId: null, proposalName: "Sin Grupo", f1Quiz: 0, f2Quiz: 0, inOfficialList: true },
-            { num: 8, cedula: "V15858775", name: "Contreras Olivar, William Eduardo", status: "delivered", modality: "Individual", proposalId: 5, proposalName: "Empresa de Servicio", f1Quiz: 20, f2Quiz: 0, inOfficialList: true },
-            { num: 9, cedula: "V24743880", name: "Garrido Ruiz Jesus Francisco", status: "pending", modality: "Sin Reportar", proposalId: null, proposalName: "Sin Grupo", f1Quiz: 20, f2Quiz: 0, inOfficialList: true },
-            { num: 10, cedula: "V30651157", name: "Ocariz Lara Carlos Alejandro", status: "pending", modality: "Sin Reportar", proposalId: null, proposalName: "Sin Grupo", f1Quiz: 0, f2Quiz: 0, inOfficialList: true },
-            { num: 11, cedula: "V31180408", name: "Omaña Colmenares Luis Alfonso", status: "delivered", modality: "Equipo 2 (3)", proposalId: 2, proposalName: "Transformadores", f1Quiz: 20, f2Quiz: 20, inOfficialList: true },
-            { num: 12, cedula: "V31098348", name: "Patiño Blanco Alejandra Antonela", status: "delivered", modality: "Individual", proposalId: 8, proposalName: "Zero Stock", f1Quiz: 20, f2Quiz: 20, inOfficialList: true },
-            { num: 13, cedula: "V31217796", name: "Perez Lobo Lahian Wilfredo", status: "delivered", modality: "Equipo 2 (3)", proposalId: 2, proposalName: "Transformadores", f1Quiz: 0, f2Quiz: 20, inOfficialList: true },
-            { num: 14, cedula: "V18564692", name: "Rico G, Jhon A", status: "delivered", modality: "Individual", proposalId: 7, proposalName: "AQUABI", f1Quiz: 12, f2Quiz: 0, inOfficialList: true },
-            { num: 15, cedula: "V28131712", name: "Sanchez Contreras Angel Gabriel", status: "delivered", modality: "Equipo 4 (2)", proposalId: 4, proposalName: "SITP San Cristóbal", f1Quiz: 20, f2Quiz: 0, inOfficialList: true },
-            { num: 16, cedula: "V24745014", name: "Sánchez Cotamo Manuel Alejandro", status: "pending", modality: "Sin Reportar", proposalId: null, proposalName: "Sin Grupo", f1Quiz: 0, f2Quiz: 0, inOfficialList: true },
-            { num: 17, cedula: "V31386357", name: "Urbina Rangel Miguel Alexander", status: "delivered", modality: "Equipo 1 (3)", proposalId: 1, proposalName: "Sistemas de Taxis", f1Quiz: 20, f2Quiz: 0, inOfficialList: true },
-            { num: 18, cedula: "V27893732", name: "Villasmil Silva Francisco Javier", status: "delivered", modality: "Equipo 3 (2)", proposalId: 3, proposalName: "NexoHogar", f1Quiz: 0, f2Quiz: 20, inOfficialList: true },
-            { num: 19, cedula: "V29976865", name: "Vizcaya Gonzalez Juan Alejandro", status: "delivered", modality: "Equipo 1 (3)", proposalId: 1, proposalName: "Sistemas de Taxis", f1Quiz: 0, f2Quiz: 0, inOfficialList: true }
+            { num: 1, cedula: "V31123065", name: "Aliendres Moreno Douglas Alejandro", email: "douglas.aliendres@unet.edu.ve", municipio: "San Cristóbal", status: "delivered", modality: "Individual", proposalId: 6, proposalName: "SIGMO-UNET", f1Quiz: 20, f2Quiz: 0, inOfficialList: true },
+            { num: 2, cedula: "V25168390", name: "Amaya Pino Maria Gabriela Alejandra", email: "mariagabriela.amaya@unet.edu.ve", municipio: "San Cristóbal", status: "pending", modality: "Sin Reportar", proposalId: null, proposalName: "Sin Grupo", f1Quiz: 0, f2Quiz: 0, inOfficialList: true },
+            { num: 3, cedula: "V27114065", name: "Arenales Zambrano Yeyner Jesus", email: "yeyner.arenales@unet.edu.ve", municipio: "San Cristóbal", status: "delivered", modality: "Equipo 1 (3)", proposalId: 1, proposalName: "Sistemas de Taxis", f1Quiz: 0, f2Quiz: 0, inOfficialList: true },
+            { num: 4, cedula: "V30965748", name: "Becerra Salamanca Moisés David", email: "moises.becerra@unet.edu.ve", municipio: "Andrés Bello", status: "delivered", modality: "Equipo 2 (3)", proposalId: 2, proposalName: "Transformadores", f1Quiz: 0, f2Quiz: 20, inOfficialList: true },
+            { num: 5, cedula: "V26702690", name: "Benitez Maestre Reinaldo Antonio", email: "reinaldo.benitez@unet.edu.ve", municipio: "Guásimos", status: "delivered", modality: "Equipo 3 (2)", proposalId: 3, proposalName: "NexoHogar", f1Quiz: 18, f2Quiz: 20, inOfficialList: true },
+            { num: 6, cedula: "V31019515", name: "Carrillo Ortiz Kelwuin Esloyner", email: "kelwuin.carrillo@unet.edu.ve", municipio: "San Cristóbal", status: "delivered", modality: "Equipo 4 (2)", proposalId: 4, proposalName: "SITP San Cristóbal", f1Quiz: 20, f2Quiz: 20, inOfficialList: true },
+            { num: 7, cedula: "V30360964", name: "Chacón Moncada Jesús Antonio", email: "jesusantonio.chaconmoncada@unet.edu.ve", municipio: "Lobatera", status: "pending", modality: "Sin Reportar", proposalId: null, proposalName: "Sin Grupo", f1Quiz: 0, f2Quiz: 0, inOfficialList: true },
+            { num: 8, cedula: "V15858775", name: "Contreras Olivar, William Eduardo", email: "william.contreras@unet.edu.ve", municipio: "San Cristóbal", status: "delivered", modality: "Individual", proposalId: 5, proposalName: "Empresa de Servicio", f1Quiz: 20, f2Quiz: 0, inOfficialList: true },
+            { num: 9, cedula: "V24743880", name: "Garrido Ruiz Jesus Francisco", email: "jesus.garrido@unet.edu.ve", municipio: "San Cristóbal", status: "pending", modality: "Sin Reportar", proposalId: null, proposalName: "Sin Grupo", f1Quiz: 20, f2Quiz: 0, inOfficialList: true },
+            { num: 10, cedula: "V30651157", name: "Ocariz Lara Carlos Alejandro", email: "carlos.ocarizl@unet.edu.ve", municipio: "San Cristóbal", status: "pending", modality: "Sin Reportar", proposalId: null, proposalName: "Sin Grupo", f1Quiz: 0, f2Quiz: 0, inOfficialList: true },
+            { num: 11, cedula: "V31180408", name: "Omaña Colmenares Luis Alfonso", email: "luis.omanac@unet.edu.ve", municipio: "Guásimos", status: "delivered", modality: "Equipo 2 (3)", proposalId: 2, proposalName: "Transformadores", f1Quiz: 20, f2Quiz: 20, inOfficialList: true },
+            { num: 12, cedula: "V31098348", name: "Patiño Blanco Alejandra Antonela", email: "alejandra.patino@unet.edu.ve", municipio: "San Cristóbal", status: "delivered", modality: "Individual", proposalId: 8, proposalName: "Zero Stock", f1Quiz: 20, f2Quiz: 20, inOfficialList: true },
+            { num: 13, cedula: "V31217796", name: "Perez Lobo Lahian Wilfredo", email: "lahian.perez@unet.edu.ve", municipio: "San Cristóbal", status: "delivered", modality: "Equipo 2 (3)", proposalId: 2, proposalName: "Transformadores", f1Quiz: 0, f2Quiz: 20, inOfficialList: true },
+            { num: 14, cedula: "V18564692", name: "Rico G, Jhon A", email: "jhon.rico@unet.edu.ve", municipio: "Cárdenas", status: "delivered", modality: "Individual", proposalId: 7, proposalName: "AQUABI", f1Quiz: 12, f2Quiz: 0, inOfficialList: true },
+            { num: 15, cedula: "V28131712", name: "Sanchez Contreras Angel Gabriel", email: "angelg.sanchez@unet.edu.ve", municipio: "San Cristóbal", status: "delivered", modality: "Equipo 4 (2)", proposalId: 4, proposalName: "SITP San Cristóbal", f1Quiz: 20, f2Quiz: 0, inOfficialList: true },
+            { num: 16, cedula: "V24745014", name: "Sánchez Cotamo Manuel Alejandro", email: "manuelalejandro.sanchez@unet.edu.ve", municipio: "Torbes", status: "pending", modality: "Sin Reportar", proposalId: null, proposalName: "Sin Grupo", f1Quiz: 0, f2Quiz: 0, inOfficialList: true },
+            { num: 17, cedula: "V31386357", name: "Urbina Rangel Miguel Alexander", email: "miguelalexander.urbina@unet.edu.ve", municipio: "San Cristóbal", status: "delivered", modality: "Equipo 1 (3)", proposalId: 1, proposalName: "Sistemas de Taxis", f1Quiz: 20, f2Quiz: 0, inOfficialList: true },
+            { num: 18, cedula: "V27893732", name: "Villasmil Silva Francisco Javier", email: "francisco.villasmil@unet.edu.ve", municipio: "San Cristóbal", status: "delivered", modality: "Equipo 3 (2)", proposalId: 3, proposalName: "NexoHogar", f1Quiz: 0, f2Quiz: 20, inOfficialList: true },
+            { num: 19, cedula: "V29976865", name: "Vizcaya Gonzalez Juan Alejandro", email: "juan.vizcaya@unet.edu.ve", municipio: "San Cristóbal", status: "delivered", modality: "Equipo 1 (3)", proposalId: 1, proposalName: "Sistemas de Taxis", f1Quiz: 0, f2Quiz: 0, inOfficialList: true }
         ];
 
         // 2. Proposals Technical Analysis Data (Teams ordered by official roster, then individuals by submission order)
@@ -1314,7 +1314,7 @@
             const filtered = studentRoster.filter(s => {
                 const matchesFilter = currentRosterFilter === 'all'
                     || (currentRosterFilter === 'individual' ? s.modality.startsWith('Individual') : s.status === currentRosterFilter);
-                const matchesQuery = !query || s.name.toLowerCase().includes(query) || s.cedula.toLowerCase().includes(query) || s.proposalName.toLowerCase().includes(query);
+                const matchesQuery = !query || s.name.toLowerCase().includes(query) || s.cedula.toLowerCase().includes(query) || s.proposalName.toLowerCase().includes(query) || (s.email && s.email.toLowerCase().includes(query)) || (s.municipio && s.municipio.toLowerCase().includes(query));
                 return matchesFilter && matchesQuery;
             });
 
@@ -1339,7 +1339,14 @@
                     <tr class="hover:bg-slate-50/80 dark:hover:bg-slate-900/50 transition">
                         <td class="p-3 text-center font-mono font-bold text-slate-500">${s.num}</td>
                         <td class="p-3 font-mono text-slate-700 dark:text-slate-300 whitespace-nowrap">${s.cedula}</td>
-                        <td class="p-3 font-bold text-slate-900 dark:text-white">${s.name}</td>
+                        <td class="p-3">
+                            <div class="font-bold text-slate-900 dark:text-white">${s.name}</div>
+                            <div class="text-[10px] text-slate-500 dark:text-slate-400 font-mono flex items-center gap-1.5">
+                                <a href="mailto:${s.email}" class="hover:text-emerald-600 dark:hover:text-emerald-400 hover:underline">${s.email}</a>
+                                <span>&bull;</span>
+                                <span>${s.municipio}</span>
+                            </div>
+                        </td>
                         <td class="p-3 whitespace-nowrap">${groupBadge}</td>
                         <td class="p-3 text-center font-mono text-slate-700 dark:text-slate-300">${s.f1Quiz > 0 ? s.f1Quiz : '—'}</td>
                         <td class="p-3 text-center font-mono text-slate-700 dark:text-slate-300">${prop && prop.f1Score !== null ? f1Def : '—'}</td>
