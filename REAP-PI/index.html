@@ -178,7 +178,7 @@
                     </div>
                     <div class="space-y-0.5">
                         <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Corte de Revisión & Sede</div>
-                        <div class="font-semibold text-slate-900 dark:text-white">Noviembre, 2026 (Listado 23/11/2026)</div>
+                        <div class="font-semibold text-slate-900 dark:text-white">Diciembre, 2026 (Defensa F1–F2: 04/12/2026)</div>
                         <div class="text-xs text-slate-500 dark:text-slate-400 flex items-center space-x-1">
                             <i data-lucide="map-pin" class="w-3 h-3 text-red-500"></i>
                             <span>San Cristóbal, Estado Táchira, Venezuela</span>
@@ -198,13 +198,13 @@
                 <div class="relative z-10 space-y-4">
                     <div class="inline-flex items-center space-x-2 px-3.5 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs font-semibold">
                         <i data-lucide="radar" class="w-4 h-4"></i>
-                        <span>Diagnóstico Técnico de Propuestas &bull; Fases 1 a 5 (Énfasis F1–F2)</span>
+                        <span>Evaluación Fases 1–2 (04/12/2026) &bull; Auditoría GitHub (Base 80 Pts c/u)</span>
                     </div>
                     <h1 class="text-2xl sm:text-4xl font-black tracking-tight text-white leading-tight">
-                        Análisis de Propuestas del Programa Integrador (REAP-PI)
+                        Análisis y Evaluación del Programa Integrador (REAP-PI)
                     </h1>
                     <p class="text-slate-300 text-xs sm:text-sm md:text-base leading-relaxed max-w-4xl">
-                        Plataforma dinámica de retroalimentación técnica constructiva para los equipos del corte <strong>Noviembre 2026</strong>. Evalúa la solidez de cada propuesta frente a las <strong>Fases 1 y 2</strong> (Arquitectura Onion, validación de stock/reglas, RFC 7807, EF Core 10, Fluent API y borrado lógico) y su proyección hacia las <strong>Fases 3, 4 y 5</strong> (JWT/RBAC, React 18 + KPIs, xUnit/Moq y Docker/CI-CD).
+                        Plataforma dinámica de evaluación objetiva y retroalimentación técnica para los equipos de <strong>DAW (0423807T)</strong>. Integra los resultados de la <strong>Defensa Presencial y Virtual del 04 de diciembre</strong> junto con la auditoría directa de cada repositorio en <strong>GitHub</strong> bajo las rúbricas oficiales de <strong>Fase 1 (80 pts)</strong> y <strong>Fase 2 (80 pts)</strong>.
                     </p>
 
                     <!-- 4 KPI Cards de Participación -->
@@ -255,22 +255,75 @@
                         <i data-lucide="alert-triangle" class="w-5 h-5"></i>
                     </div>
                     <div class="space-y-1 text-xs">
-                        <h3 class="font-extrabold text-amber-900 dark:text-amber-200 text-sm">Alerta 1: Entrega Sin Portada Formal ("Cero Stock" — Alejandra Patiño)</h3>
+                        <h3 class="font-extrabold text-amber-900 dark:text-amber-200 text-sm">Alerta 1: Ausencia de Defensa P5, Rama F2 sin Merge en P3 &amp; Pendientes en P8</h3>
                         <p class="text-amber-800 dark:text-amber-300/90 leading-relaxed">
-                            La <strong>Propuesta 8 (Sistema Bajo Pedido / Cero Stock)</strong> corresponde a <strong>Patiño Blanco Alejandra Antonela (V-31.098.348)</strong>, pero fue entregada <strong>sin portada ni datos de identificación dentro del documento</strong>. Es indispensable incorporar una portada formal con nombre, cédula y datos de la asignatura, además de personalizar los ejemplos técnicos.
+                            <strong>P5 (Empresa de Servicio — William Contreras)</strong> no presentó defensa ni entregó repositorio. <strong>P3 (NexoHogar)</strong> implementó su Fase 2 en la rama <code>implementacion-fase2</code> (pendiente hacer merge a <code>main</code>). <strong>P8 (Cero Stock)</strong> requiere completar Data Seeding, repositorios con <code>.AsNoTracking()</code>, borrado lógico y cambiar <code>DeleteBehavior.Cascade</code> a <code>Restrict</code>.
                         </p>
                     </div>
                 </div>
 
                 <div class="rounded-3xl p-5 bg-sky-50/90 dark:bg-sky-950/30 border border-sky-300/80 dark:border-sky-700/60 flex items-start space-x-3.5 shadow-sm">
                     <div class="p-2.5 rounded-2xl bg-sky-500/20 text-sky-700 dark:text-sky-300 shrink-0">
-                        <i data-lucide="user-check" class="w-5 h-5"></i>
+                        <i data-lucide="check-circle-2" class="w-5 h-5"></i>
                     </div>
                     <div class="space-y-1 text-xs">
-                        <h3 class="font-extrabold text-sky-900 dark:text-sky-200 text-sm">Actualización Listado Oficial (23–24/11): +1 Equipo y 5 Pendientes</h3>
+                        <h3 class="font-extrabold text-sky-900 dark:text-sky-200 text-sm">Defensa 04/12 &amp; Auditoría GitHub (Base 80 Pts Fase 1 + 80 Pts Fase 2)</h3>
                         <p class="text-sky-800 dark:text-sky-300/90 leading-relaxed">
-                            Se incorporó la <strong>Propuesta 4 (Equipo 4: SITP San Cristóbal)</strong> de <strong>Kelwuin Carrillo (#6)</strong> y <strong>Angel Sanchez (#15)</strong>, elevando la cobertura a <strong>14 / 19 (73.7%)</strong>. Quedan <strong>5</strong> alumnos sin reporte que pueden integrarse con las <strong>4 propuestas individuales</strong> o conformar un 5to equipo.
+                            Se auditaron los 6 repositorios públicos accesibles (<strong>P1, P2, P3, P4, P6, P7</strong>) cruzando la coevaluación de la defensa con la verificación directa del código fuente: capas Onion, <code>BaseEntity</code>, <code>ExceptionMiddleware</code> (RFC 7807), Fluent API, <code>DeleteBehavior.Restrict</code>, migraciones, Data Seeding y <code>.AsNoTracking()</code>.
                         </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Convocatoria Defensa 11 de Diciembre (Fase 3) + Alumnos Sin Defensa -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+                <!-- Próxima Defensa 11/12 -->
+                <div class="lg:col-span-7 rounded-3xl p-5 sm:p-6 bg-indigo-50/90 dark:bg-indigo-950/35 border border-indigo-300/80 dark:border-indigo-700/60 space-y-3 shadow-sm">
+                    <div class="flex items-start space-x-3.5">
+                        <div class="p-2.5 rounded-2xl bg-indigo-500/20 text-indigo-700 dark:text-indigo-300 shrink-0">
+                            <i data-lucide="calendar-clock" class="w-5 h-5"></i>
+                        </div>
+                        <div class="space-y-1">
+                            <span class="text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded-full bg-indigo-600 text-white">Próxima Evaluación</span>
+                            <h3 class="font-extrabold text-indigo-950 dark:text-indigo-100 text-sm sm:text-base">Defensa del Viernes 11 de Diciembre — Fase 3 &amp; Correcciones F1–F2</h3>
+                        </div>
+                    </div>
+                    <ul class="text-xs text-indigo-900 dark:text-indigo-200/90 space-y-1.5 pl-1">
+                        <li class="flex items-start space-x-2">
+                            <i data-lucide="shield-check" class="w-4 h-4 text-indigo-600 dark:text-indigo-400 shrink-0 mt-0.5"></i>
+                            <span><strong>Autenticación JWT &amp; RBAC:</strong> Emisión de tokens JWT Bearer, protección de endpoints con roles (<code>401 Unauthorized</code> / <code>403 Forbidden</code>) y validación con <code>FluentValidation</code>.</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <i data-lucide="layout-dashboard" class="w-4 h-4 text-indigo-600 dark:text-indigo-400 shrink-0 mt-0.5"></i>
+                            <span><strong>Mínimo 2 Interfaces Visuales:</strong> Presentar al menos <strong>dos (2) interfaces</strong> funcionales para visualizar la autenticación (ej. pantalla de <em>Login</em> + vista/panel diferenciado por rol o estado autenticado).</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <i data-lucide="wrench" class="w-4 h-4 text-indigo-600 dark:text-indigo-400 shrink-0 mt-0.5"></i>
+                            <span><strong>Correcciones Fase 1 y Fase 2:</strong> Se verificará obligatoriamente la subsanación de las observaciones técnicas indicadas a cada equipo en esta plataforma (ej. merge F2 a <code>main</code> en P3, desacoplar EF Core en P4, <code>Restrict</code>/commits en P6, <code>Seeding</code>/<code>.AsNoTracking()</code>/<code>Soft Delete</code> en P8).</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Listado Sin Entrega / Defensa Diferida -->
+                <div class="lg:col-span-5 rounded-3xl p-5 sm:p-6 bg-rose-50/90 dark:bg-rose-950/30 border border-rose-300/80 dark:border-rose-700/60 space-y-3 shadow-sm flex flex-col justify-between">
+                    <div class="space-y-2">
+                        <div class="flex items-start space-x-3">
+                            <div class="p-2.5 rounded-2xl bg-rose-500/20 text-rose-700 dark:text-rose-300 shrink-0">
+                                <i data-lucide="user-x" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-extrabold text-rose-950 dark:text-rose-100 text-sm">Estudiantes Sin Entrega ni Defensa (04/12)</h3>
+                                <p class="text-[11px] text-rose-800 dark:text-rose-300/90">Se solicita comunicarse a la brevedad con <a href="mailto:gramirezs@unet.edu.ve" class="font-mono font-bold underline">gramirezs@unet.edu.ve</a> para coordinar, según caso justificado, la <strong>defensa diferida en modalidad virtual</strong>:</p>
+                            </div>
+                        </div>
+                        <ul class="text-[11px] text-rose-900 dark:text-rose-200 space-y-1 bg-white/60 dark:bg-navy-950/50 rounded-2xl p-3 border border-rose-200/70 dark:border-rose-800/50">
+                            <li><strong>#2</strong> Amaya Pino Maria Gabriela Alejandra <span class="font-mono text-rose-600 dark:text-rose-400">(V25168390)</span> — Sin grupo</li>
+                            <li><strong>#7</strong> Chacón Moncada Jesús Antonio <span class="font-mono text-rose-600 dark:text-rose-400">(V30360964)</span> — Sin grupo</li>
+                            <li><strong>#8</strong> Contreras Olivar, William Eduardo <span class="font-mono text-rose-600 dark:text-rose-400">(V15858775)</span> — P5 (No defendió)</li>
+                            <li><strong>#9</strong> Garrido Ruiz Jesus Francisco <span class="font-mono text-rose-600 dark:text-rose-400">(V24743880)</span> — Sin grupo</li>
+                            <li><strong>#10</strong> Ocariz Lara Carlos Alejandro <span class="font-mono text-rose-600 dark:text-rose-400">(V30651157)</span> — Sin grupo</li>
+                            <li><strong>#16</strong> Sánchez Cotamo Manuel Alejandro <span class="font-mono text-rose-600 dark:text-rose-400">(V24745014)</span> — Sin grupo</li>
+                        </ul>
                     </div>
                 </div>
             </div>
@@ -340,6 +393,36 @@
                 </div>
             </div>
 
+            <!-- Tabla Oficial de Calificaciones Defensa Fases 1 y 2 (04/12/2026) -->
+            <div class="rounded-3xl glass-card p-6 sm:p-7 border border-slate-200/80 dark:border-slate-800 space-y-4">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <div>
+                        <h2 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white flex items-center space-x-2">
+                            <i data-lucide="award" class="w-5 h-5 text-emerald-500"></i>
+                            <span>Calificaciones Oficiales — Defensa 04/12 &amp; Auditoría GitHub (Base 80 Pts c/u)</span>
+                        </h2>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">Evaluación independiente de Fase 1 (Máx. 80 pts) y Fase 2 (Máx. 80 pts) según rúbricas oficiales y código fuente</p>
+                    </div>
+                    <span class="text-xs font-mono font-bold px-3 py-1 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">Corte: 04/12/2026</span>
+                </div>
+                <div class="overflow-x-auto rounded-2xl border border-slate-200/70 dark:border-slate-800">
+                    <table class="w-full text-left text-xs sm:text-sm min-w-[820px]">
+                        <thead class="bg-slate-100/90 dark:bg-slate-900/90 text-slate-700 dark:text-slate-300 font-bold border-b border-slate-200 dark:border-slate-800">
+                            <tr>
+                                <th class="p-3.5">Equipo / Proyecto</th>
+                                <th class="p-3.5 text-center">Fase 1 (/80)</th>
+                                <th class="p-3.5 text-center">Fase 2 (/80)</th>
+                                <th class="p-3.5">Observación Objetiva (Repo GitHub + Defensa 04/12)</th>
+                                <th class="p-3.5 text-right no-print">Repositorio</th>
+                            </tr>
+                        </thead>
+                        <tbody id="defense-scores-tbody" class="divide-y divide-slate-200/60 dark:divide-slate-800 text-xs">
+                            <!-- Rendered by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
             <!-- Tarjetas Rápidas de las 8 Propuestas -->
             <div class="space-y-4">
                 <div class="flex items-center justify-between flex-wrap gap-2">
@@ -360,9 +443,9 @@
                     <div>
                         <h2 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white flex items-center space-x-2">
                             <i data-lucide="users" class="w-5 h-5 text-emerald-500"></i>
-                            <span>Seguimiento Individual — Listado Oficial Control de Estudios (23/11/2026)</span>
+                            <span>Calificaciones Unidad 1 — Total Parcial 1 (Quiz /20 + Defensa /80)</span>
                         </h2>
-                        <p class="text-xs text-slate-500 dark:text-slate-400">19 estudiantes inscritos oficialmente en 0423807T — Desarrollo de Aplicaciones Web</p>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">19 estudiantes inscritos en 0423807T &bull; Total Parcial 1 = Promedio (Fase 1 Total + Fase 2 Total) / 2</p>
                     </div>
 
                     <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 no-print">
@@ -380,16 +463,21 @@
                 </div>
 
                 <div class="overflow-x-auto rounded-2xl border border-slate-200/70 dark:border-slate-800">
-                    <table class="w-full text-left text-xs sm:text-sm min-w-[720px]">
+                    <table class="w-full text-left text-xs sm:text-sm min-w-[980px]">
                         <thead class="bg-slate-100/90 dark:bg-slate-900/90 text-slate-700 dark:text-slate-300 font-bold border-b border-slate-200 dark:border-slate-800">
                             <tr>
-                                <th class="p-3.5 text-center w-12">N°</th>
-                                <th class="p-3.5">Cédula</th>
-                                <th class="p-3.5">Estudiante</th>
-                                <th class="p-3.5">Estado de Entrega</th>
-                                <th class="p-3.5">Modalidad</th>
-                                <th class="p-3.5">Propuesta Asociada</th>
-                                <th class="p-3.5 text-right no-print">Acción</th>
+                                <th class="p-3 text-center w-10">N°</th>
+                                <th class="p-3">Cédula</th>
+                                <th class="p-3">Estudiante</th>
+                                <th class="p-3">Grupo / Equipo</th>
+                                <th class="p-3 text-center bg-blue-50/70 dark:bg-blue-950/30">F1 Quiz<span class="block text-[10px] font-normal text-slate-400">/20</span></th>
+                                <th class="p-3 text-center bg-blue-50/70 dark:bg-blue-950/30">F1 Def.<span class="block text-[10px] font-normal text-slate-400">/80</span></th>
+                                <th class="p-3 text-center bg-blue-100/70 dark:bg-blue-900/40 text-blue-800 dark:text-blue-200">F1 Total<span class="block text-[10px] font-normal">/100</span></th>
+                                <th class="p-3 text-center bg-teal-50/70 dark:bg-teal-950/30">F2 Quiz<span class="block text-[10px] font-normal text-slate-400">/20</span></th>
+                                <th class="p-3 text-center bg-teal-50/70 dark:bg-teal-950/30">F2 Def.<span class="block text-[10px] font-normal text-slate-400">/80</span></th>
+                                <th class="p-3 text-center bg-teal-100/70 dark:bg-teal-900/40 text-teal-800 dark:text-teal-200">F2 Total<span class="block text-[10px] font-normal">/100</span></th>
+                                <th class="p-3 text-center bg-amber-100/80 dark:bg-amber-950/50 text-amber-900 dark:text-amber-200">Total Parcial 1<span class="block text-[10px] font-normal">Prom (F1–F2) /100</span></th>
+                                <th class="p-3 text-right no-print">Acción</th>
                             </tr>
                         </thead>
                         <tbody id="roster-table-body" class="divide-y divide-slate-200/60 dark:divide-slate-800 text-xs">
@@ -496,7 +584,8 @@
                         <tr>
                             <th class="p-4">Propuesta</th>
                             <th class="p-4">Autores & Estatus Listado</th>
-                            <th class="p-4 text-center">Madurez Global</th>
+                            <th class="p-4 text-center">Fase 1 (/80)</th>
+                            <th class="p-4 text-center">Fase 2 (/80)</th>
                             <th class="p-4">F1: Dominio & Stock</th>
                             <th class="p-4">F2: Fluent API & Soft Delete</th>
                             <th class="p-4">F3: RBAC & JWT</th>
@@ -555,27 +644,27 @@
     </footer>
 
     <script>
-        // 1. Official Enrolled Roster (Control de Estudios UNET 23/11/2026 - 19 students)
+        // 1. Official Enrolled Roster (Control de Estudios UNET - 19 students + Quiz F1/F2 scores)
         const studentRoster = [
-            { num: 1, cedula: "V31123065", name: "Aliendres Moreno Douglas Alejandro", status: "delivered", modality: "Individual", proposalId: 6, proposalName: "SIGMO-UNET (Ordeño en Fincas)", inOfficialList: true },
-            { num: 2, cedula: "V25168390", name: "Amaya Pino Maria Gabriela Alejandra", status: "pending", modality: "Sin Reportar", proposalId: null, proposalName: "Pendiente de grupo/propuesta", inOfficialList: true },
-            { num: 3, cedula: "V27114065", name: "Arenales Zambrano Yeyner Jesus", status: "delivered", modality: "Equipo 1 (3)", proposalId: 1, proposalName: "Sistema de Taxis (Líneas Frontera / RUTA)", inOfficialList: true },
-            { num: 4, cedula: "V30965748", name: "Becerra Salamanca Moisés David", status: "delivered", modality: "Equipo 2 (3)", proposalId: 2, proposalName: "Transformadores Wilfredo Pérez", inOfficialList: true },
-            { num: 5, cedula: "V26702690", name: "Benitez Maestre Reinaldo Antonio", status: "delivered", modality: "Equipo 3 (2)", proposalId: 3, proposalName: "NexoHogar (Servicios Técnicos)", inOfficialList: true },
-            { num: 6, cedula: "V31019515", name: "Carrillo Ortiz Kelwuin Esloyner", status: "delivered", modality: "Equipo 4 (2)", proposalId: 4, proposalName: "SITP San Cristóbal (Transporte Urbano)", inOfficialList: true },
-            { num: 7, cedula: "V30360964", name: "Chacón Moncada Jesús Antonio", status: "pending", modality: "Sin Reportar", proposalId: null, proposalName: "Pendiente de grupo/propuesta", inOfficialList: true },
-            { num: 8, cedula: "V15858775", name: "Contreras Olivar, William Eduardo", status: "delivered", modality: "Individual", proposalId: 5, proposalName: "Sistema para Empresa de Servicio", inOfficialList: true },
-            { num: 9, cedula: "V24743880", name: "Garrido Ruiz Jesus Francisco", status: "pending", modality: "Sin Reportar", proposalId: null, proposalName: "Pendiente de grupo/propuesta", inOfficialList: true },
-            { num: 10, cedula: "V30651157", name: "Ocariz Lara Carlos Alejandro", status: "pending", modality: "Sin Reportar", proposalId: null, proposalName: "Pendiente de grupo/propuesta", inOfficialList: true },
-            { num: 11, cedula: "V31180408", name: "Omaña Colmenares Luis Alfonso", status: "delivered", modality: "Equipo 2 (3)", proposalId: 2, proposalName: "Transformadores Wilfredo Pérez", inOfficialList: true },
-            { num: 12, cedula: "V31098348", name: "Patiño Blanco Alejandra Antonela", status: "delivered", modality: "Individual (Sin Portada)", proposalId: 8, proposalName: "Sistema Bajo Pedido (Cero Stock) — Librería", inOfficialList: true },
-            { num: 13, cedula: "V31217796", name: "Perez Lobo Lahian Wilfredo", status: "delivered", modality: "Equipo 2 (3)", proposalId: 2, proposalName: "Transformadores Wilfredo Pérez", inOfficialList: true },
-            { num: 14, cedula: "V18564692", name: "Rico G, Jhon A", status: "delivered", modality: "Individual", proposalId: 7, proposalName: "AQUABI (Productos del Mar)", inOfficialList: true },
-            { num: 15, cedula: "V28131712", name: "Sanchez Contreras Angel Gabriel", status: "delivered", modality: "Equipo 4 (2)", proposalId: 4, proposalName: "SITP San Cristóbal (Transporte Urbano)", inOfficialList: true },
-            { num: 16, cedula: "V24745014", name: "Sánchez Cotamo Manuel Alejandro", status: "pending", modality: "Sin Reportar", proposalId: null, proposalName: "Pendiente de grupo/propuesta", inOfficialList: true },
-            { num: 17, cedula: "V31386357", name: "Urbina Rangel Miguel Alexander", status: "delivered", modality: "Equipo 1 (3)", proposalId: 1, proposalName: "Sistema de Taxis (Líneas Frontera / RUTA)", inOfficialList: true },
-            { num: 18, cedula: "V27893732", name: "Villasmil Silva Francisco Javier", status: "delivered", modality: "Equipo 3 (2)", proposalId: 3, proposalName: "NexoHogar (Servicios Técnicos)", inOfficialList: true },
-            { num: 19, cedula: "V29976865", name: "Vizcaya Gonzalez Juan Alejandro", status: "delivered", modality: "Equipo 1 (3)", proposalId: 1, proposalName: "Sistema de Taxis (Líneas Frontera / RUTA)", inOfficialList: true }
+            { num: 1, cedula: "V31123065", name: "Aliendres Moreno Douglas Alejandro", status: "delivered", modality: "Individual", proposalId: 6, proposalName: "SIGMO-UNET", f1Quiz: 20, f2Quiz: 0, inOfficialList: true },
+            { num: 2, cedula: "V25168390", name: "Amaya Pino Maria Gabriela Alejandra", status: "pending", modality: "Sin Reportar", proposalId: null, proposalName: "Sin Grupo", f1Quiz: 0, f2Quiz: 0, inOfficialList: true },
+            { num: 3, cedula: "V27114065", name: "Arenales Zambrano Yeyner Jesus", status: "delivered", modality: "Equipo 1 (3)", proposalId: 1, proposalName: "Sistemas de Taxis", f1Quiz: 0, f2Quiz: 0, inOfficialList: true },
+            { num: 4, cedula: "V30965748", name: "Becerra Salamanca Moisés David", status: "delivered", modality: "Equipo 2 (3)", proposalId: 2, proposalName: "Transformadores", f1Quiz: 0, f2Quiz: 20, inOfficialList: true },
+            { num: 5, cedula: "V26702690", name: "Benitez Maestre Reinaldo Antonio", status: "delivered", modality: "Equipo 3 (2)", proposalId: 3, proposalName: "NexoHogar", f1Quiz: 18, f2Quiz: 20, inOfficialList: true },
+            { num: 6, cedula: "V31019515", name: "Carrillo Ortiz Kelwuin Esloyner", status: "delivered", modality: "Equipo 4 (2)", proposalId: 4, proposalName: "SITP San Cristóbal", f1Quiz: 20, f2Quiz: 20, inOfficialList: true },
+            { num: 7, cedula: "V30360964", name: "Chacón Moncada Jesús Antonio", status: "pending", modality: "Sin Reportar", proposalId: null, proposalName: "Sin Grupo", f1Quiz: 0, f2Quiz: 0, inOfficialList: true },
+            { num: 8, cedula: "V15858775", name: "Contreras Olivar, William Eduardo", status: "delivered", modality: "Individual", proposalId: 5, proposalName: "Empresa de Servicio", f1Quiz: 20, f2Quiz: 0, inOfficialList: true },
+            { num: 9, cedula: "V24743880", name: "Garrido Ruiz Jesus Francisco", status: "pending", modality: "Sin Reportar", proposalId: null, proposalName: "Sin Grupo", f1Quiz: 20, f2Quiz: 0, inOfficialList: true },
+            { num: 10, cedula: "V30651157", name: "Ocariz Lara Carlos Alejandro", status: "pending", modality: "Sin Reportar", proposalId: null, proposalName: "Sin Grupo", f1Quiz: 0, f2Quiz: 0, inOfficialList: true },
+            { num: 11, cedula: "V31180408", name: "Omaña Colmenares Luis Alfonso", status: "delivered", modality: "Equipo 2 (3)", proposalId: 2, proposalName: "Transformadores", f1Quiz: 20, f2Quiz: 20, inOfficialList: true },
+            { num: 12, cedula: "V31098348", name: "Patiño Blanco Alejandra Antonela", status: "delivered", modality: "Individual", proposalId: 8, proposalName: "Cero Stock", f1Quiz: 20, f2Quiz: 20, inOfficialList: true },
+            { num: 13, cedula: "V31217796", name: "Perez Lobo Lahian Wilfredo", status: "delivered", modality: "Equipo 2 (3)", proposalId: 2, proposalName: "Transformadores", f1Quiz: 0, f2Quiz: 20, inOfficialList: true },
+            { num: 14, cedula: "V18564692", name: "Rico G, Jhon A", status: "delivered", modality: "Individual", proposalId: 7, proposalName: "AQUABI", f1Quiz: 12, f2Quiz: 0, inOfficialList: true },
+            { num: 15, cedula: "V28131712", name: "Sanchez Contreras Angel Gabriel", status: "delivered", modality: "Equipo 4 (2)", proposalId: 4, proposalName: "SITP San Cristóbal", f1Quiz: 20, f2Quiz: 0, inOfficialList: true },
+            { num: 16, cedula: "V24745014", name: "Sánchez Cotamo Manuel Alejandro", status: "pending", modality: "Sin Reportar", proposalId: null, proposalName: "Sin Grupo", f1Quiz: 0, f2Quiz: 0, inOfficialList: true },
+            { num: 17, cedula: "V31386357", name: "Urbina Rangel Miguel Alexander", status: "delivered", modality: "Equipo 1 (3)", proposalId: 1, proposalName: "Sistemas de Taxis", f1Quiz: 20, f2Quiz: 0, inOfficialList: true },
+            { num: 18, cedula: "V27893732", name: "Villasmil Silva Francisco Javier", status: "delivered", modality: "Equipo 3 (2)", proposalId: 3, proposalName: "NexoHogar", f1Quiz: 0, f2Quiz: 20, inOfficialList: true },
+            { num: 19, cedula: "V29976865", name: "Vizcaya Gonzalez Juan Alejandro", status: "delivered", modality: "Equipo 1 (3)", proposalId: 1, proposalName: "Sistemas de Taxis", f1Quiz: 0, f2Quiz: 0, inOfficialList: true }
         ];
 
         // 2. Proposals Technical Analysis Data (Teams ordered by official roster, then individuals by submission order)
@@ -592,25 +681,43 @@
                 ],
                 rosterStatus: "Equipo 1 (3) en Listado Oficial",
                 badgeColor: "from-rose-700 to-amber-700",
-                statusTag: "Buen Dominio — Falta Stack & Umbrales",
-                statusTagClass: "bg-amber-100 text-amber-800 dark:bg-amber-950/80 dark:text-amber-300 border border-amber-300 dark:border-amber-700",
+                statusTag: "F1–F2 Sólidas (Repo Auditado)",
+                statusTagClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700",
                 icon: "car",
-                scores: { f1: 48, f2: 42, f3: 25, f4: 68, f5: 15 },
-                totalScore: 42,
+                repoUrl: "https://github.com/m1xter/App_admin_taxi",
+                repoAccessible: true,
+                defenseStatus: "Auditado en GitHub (04/12)",
+                f1Score: 78,
+                f2Score: 76,
+                f1Breakdown: [
+                    { name: "Arquitectura Onion & Regla de Dependencia", pts: 25, max: 25, note: "4 capas .NET 10 limpias; Core.Domain 100% puro sin paquetes externos." },
+                    { name: "Modelado de Entidades Base", pts: 15, max: 15, note: "BaseEntity con Id (Guid), CreatedAt (DateTime.UtcNow) e IsDeleted." },
+                    { name: "ExceptionMiddleware RFC 7807", pts: 30, max: 30, note: "Captura 409, 400 (InvalidOperation/Argument), 404 (KeyNotFound) y 500 ocultando stack trace en application/problem+json." },
+                    { name: "Repositorio GitHub & Documentación", pts: 8, max: 10, note: "12+ commits claros, .gitignore sin bin/obj y README completo; faltan capturas de Postman/Swagger en el repo." }
+                ],
+                f2Breakdown: [
+                    { name: "Fluent API & Reglas de Persistencia", pts: 28, max: 30, note: "BaseEntityConfiguration + 6 IEntityTypeConfiguration<T>, HasPrecision(18,2)/(18,4), índices únicos, Restrict y HasQueryFilter(!IsDeleted)." },
+                    { name: "DbContext & Migraciones Versionadas", pts: 20, max: 20, note: "ApplyConfigurationsFromAssembly + 3 migraciones limpias (incl. Token de Concurrencia en Vehicle)." },
+                    { name: "Siembra de Datos Representativa", pts: 15, max: 15, note: "SeedData completo con HasData para People, Vehicles, Assignments, ExchangeRates, Fees y OperatingExpenses." },
+                    { name: "Repositorios & AsNoTracking()", pts: 13, max: 15, note: "Uso de .AsNoTracking() en FeeRepository, PersonRepository y VehicleRepository; faltan evidencias gráficas de pgAdmin/DBeaver." }
+                ],
+                defenseSummary: "Sin registros en el cuestionario de coevaluación del 04/12; evaluado 100% sobre su código en GitHub. Implementación muy sólida de Fase 1 y Fase 2 en .NET 10 con control de concurrencia optimista, tasas cambiarias (18,4) y Docker.",
+                scores: { f1: 98, f2: 95, f3: 25, f4: 68, f5: 70 },
+                totalScore: 78,
                 summary: "Plataforma administrativa para línea de taxis con 5 módulos (Flota/Vehículos, Socios y Conductores, Cobranza de Cuotas multimoneda USD/Bs, Gastos/Caja Chica y Reportes), 9 KPIs con fórmulas matemáticas y dos propuestas preliminares de branding (Líneas Frontera y RUTA).",
-                matrixF1: "Buen dominio; falta Onion, BaseEntity, RFC 7807 y reglas de asignación",
-                matrixF2: "Falta EF Core/Fluent API, claves únicas (Placa/Unidad) y Soft Delete",
-                matrixF3: "No define roles RBAC ni restricciones 403",
-                matrixF4F5: "9 KPIs (corregir símbolos PDF y añadir metas); falta xUnit/Docker",
+                matrixF1: "Sólido: Onion .NET 10, BaseEntity UTC, RFC 7807 y concurrencia (409)",
+                matrixF2: "Fluent API (18,2)/(18,4), Restrict, 3 migraciones, SeedData y AsNoTracking",
+                matrixF3: "Falta completar matriz RBAC y restricciones 403 en endpoints",
+                matrixF4F5: "9 KPIs (añadir metas); Docker dev incluido; falta suite xUnit",
                 strengths: [
-                    "Portada institucional UNET completa con los 3 integrantes y cédulas correctamente identificadas.",
-                    "Módulos operativos bien aterrizados al negocio real de una línea de taxis: control documental (RCV, licencias, certificados), historial de asignaciones unidad-conductor, cuotas multimoneda (USD/Bs) y Caja Chica.",
-                    "Incluye 9 KPIs categorizados (Financieros, Cobranza/Solvencia y Flota/Operatividad) y exploración temprana de identidad visual (Líneas Frontera / RUTA)."
+                    "Implementación sobresaliente de Fase 1 y Fase 2 en .NET 10: Core.Domain 100% puro, BaseEntity (Guid, CreatedAt UTC, IsDeleted) y control de concurrencia optimista (ConcurrencyConflictException -> 409).",
+                    "Fluent API ejemplar con BaseEntityConfiguration, precisión diferenciada (18,2) en cuotas/gastos y (18,4) en tasas cambiarias, índices únicos en placa/cédula/seriales y DeleteBehavior.Restrict.",
+                    "3 migraciones limpias en EF Core, SeedData representativo y uso consistente de .AsNoTracking() en FeeRepository, PersonRepository y VehicleRepository."
                 ],
                 obsPhase12: [
-                    { title: "Definir Arquitectura Onion (.NET 10) y RFC 7807 (Fase 1)", desc: "El documento no especifica el stack obligatorio (.NET 10, Onion Architecture, PostgreSQL 15, React 18). Deben modelar las entidades en Core.Domain heredando de BaseEntity (Guid, CreatedAt UTC, IsDeleted) y documentar ExceptionMiddleware bajo application/problem+json." },
-                    { title: "Reglas de Bloqueo de Flota, Conductores y Caja Chica (Fase 1)", desc: "Establecer validaciones estrictas en Backend (InvalidOperationException -> HTTP 400): (1) impedir asignar a ruta una unidad 'En Taller/Suspendida' o con RCV vencido, (2) evitar que un conductor opere dos unidades activas a la vez, (3) exigir TasaCambio vigente y montos > 0, y (4) bloquear egresos que dejen la Caja Chica en saldo negativo." },
-                    { title: "Fluent API, Índices Únicos y Borrado Lógico Financiero (Fase 2)", desc: "Configurar IEntityTypeConfiguration<T> con índices únicos en Placa, NumeroControl/Unidad, SerialCarroceria, Cedula y NumeroRecibo; usar HasPrecision(18,2) en cuotas/egresos y (18,4) en tasa cambiaria; DeleteBehavior.Restrict y Soft Delete (IsDeleted + HasQueryFilter) para jamás borrar físicamente recibos, cuotas ni unidades con historial." }
+                    { title: "Extender .AsNoTracking() y Documentar Evidencias en el Repositorio (Fase 2)", desc: "Ya aplican .AsNoTracking() en Fee, Person y VehicleRepository; verificar que todas las consultas de solo lectura en OperatingExpense y VehicleAssignment también lo utilicen, y adjuntar en el README o carpeta docs/ capturas de pruebas RFC 7807 en Swagger/Postman y tablas/índices en PostgreSQL." },
+                    { title: "Validar Reglas de Bloqueo de Flota y Caja Chica en Aplicación (Fase 1)", desc: "Asegurar que los servicios de Core.Application lancen InvalidOperationException (400 RFC 7807) ante: asignación de unidad 'En Taller' o con RCV vencido, doble asignación simultánea de conductor, o egresos que dejen la Caja Chica en negativo." },
+                    { title: "Integrar Endpoints de Borrado Lógico (Soft Delete) en Todos los Maestros (Fase 2)", desc: "Ya cuentan con MarkAsDeleted() en BaseEntity y HasQueryFilter(!IsDeleted) global; verificar que los endpoints DELETE de vehículos, socios y gastos invoquen el borrado lógico y nunca Remove()." }
                 ],
                 obsPhase345: [
                     { title: "Matriz RBAC y Prevención de Fraude en Caja/Recibos (Fase 3)", desc: "No especifica roles de acceso. Definir al menos: AdminDirectivo (egresos, tasas, anulación de recibos y reportes globales), OperadorTaquilla (cobro de cuotas y asignación de unidades) y SocioConductor (consulta de su solvencia y recibos -> HTTP 403 en caja chica o datos de terceros)." },
@@ -630,11 +737,29 @@
                 ],
                 rosterStatus: "Equipo 2 (3) en Listado Oficial",
                 badgeColor: "from-sky-700 to-cyan-600",
-                statusTag: "Propuesta Modelo — Lista para Construir",
+                statusTag: "Referencia F1–F2 (Defensa + GitHub)",
                 statusTagClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700",
                 icon: "zap",
-                scores: { f1: 92, f2: 90, f3: 85, f4: 82, f5: 40 },
-                totalScore: 81,
+                repoUrl: "https://github.com/TheLuixOm/Tranformadores-Wilfredo-Perez",
+                repoAccessible: true,
+                defenseStatus: "Defensa 04/12 + Auditado en GitHub",
+                f1Score: 79,
+                f2Score: 80,
+                f1Breakdown: [
+                    { name: "Arquitectura Onion & Regla de Dependencia", pts: 25, max: 25, note: "4 capas limpias en .NET 10; Core.Domain 100% puro sin dependencias externas." },
+                    { name: "Modelado de Entidades Base", pts: 15, max: 15, note: "BaseEntity con Id (Guid), CreatedAt/UpdatedAt UTC e IsDeleted; máquina de estados TransicionesPermitidas en Core.Domain." },
+                    { name: "ExceptionMiddleware RFC 7807", pts: 29, max: 30, note: "ProblemDetails + application/problem+json + traceId; doble barrera de validación (409 en servicio + 400 en repositorio) demostrada con código real." },
+                    { name: "Repositorio GitHub & Documentación", pts: 10, max: 10, note: "Commits granulares y descriptivos por fase, .gitignore limpio, README detallado y respuestas de defensa impecables." }
+                ],
+                f2Breakdown: [
+                    { name: "Fluent API & Reglas de Persistencia", pts: 30, max: 30, note: "13 configuraciones IEntityTypeConfiguration<T> con HasQueryFilter(!IsDeleted), HasPrecision(18,2)/(18,3), índices únicos y DeleteBehavior.Restrict." },
+                    { name: "DbContext & Migraciones Versionadas", pts: 20, max: 20, note: "AppDbContext con ApplyConfigurationsFromAssembly, auditoría/borrado lógico en SaveChanges y migración InitialCreate consolidada." },
+                    { name: "Siembra de Datos Representativa", pts: 15, max: 15, note: "CatalogSeed completo con HasData para Usuarios, Categorías, Proveedores, Materiales, Clientes y Transformadores." },
+                    { name: "Repositorios & AsNoTracking()", pts: 15, max: 15, note: "Repository base y especializados con .AsNoTracking(). En la defensa reconocen con precisión el efecto de HasQueryFilter + Include histórico y proponen lectura histórica controlada (+2 pts por ajuste de defensa)." }
+                ],
+                defenseSummary: "Evaluado 4 veces en la defensa del 04/12 con consenso sobresaliente. Sus respuestas escritas de defensa (+ajuste positivo) demuestran dominio total de su código: doble barrera de stock (409/400), autocrítica exacta sobre HasQueryFilter en históricos y máquina de estados en Core.Domain.",
+                scores: { f1: 96, f2: 98, f3: 85, f4: 82, f5: 40 },
+                totalScore: 85,
                 summary: "Propuesta sobresaliente para una empresa real de reparación y venta de transformadores. Separa entidades maestras y transaccionales, define una matriz RBAC exacta con HTTP 403, prohíbe stock negativo y borrado físico, y formula 4 KPIs accionables con metas, umbrales y decisiones claras.",
                 matrixF1: "Excelente: stock >= 0, orden única activa, HTTP 409",
                 matrixF2: "Claves únicas (RIF/SKU/Serie), no borrado físico, kardex",
@@ -646,9 +771,9 @@
                     "Matriz RBAC completa y 4 KPIs con metas cuantitativas claras (semáforo de stock, Lead Time <= 10d, desviación de costo <= 10%, rotación >= 0.5)."
                 ],
                 obsPhase12: [
-                    { title: "Concurrencia Optimista en Consumo de Materiales (Fase 1–2)", desc: "Al tener un Almacenista y varios Técnicos descontando materiales en paralelo (ventas + órdenes de reparación), agregar control de concurrencia optimista (RowVersion / xmin en PostgreSQL) en la entidad Material para evitar condiciones de carrera que lleven el stock por debajo de cero." },
-                    { title: "Precisión Decimal Diferenciada y Máquinas de Estado (Fase 2)", desc: "En Fluent API, usar HasPrecision(18,2) para costos/precios USD, pero considerar HasPrecision(18,3) para MovimientoStock.Cantidad (cobre por kg/metros, aceite por litros). Documentar explícitamente las transiciones permitidas en OrdenReparación y aplicar HasQueryFilter(!IsDeleted) + DeleteBehavior.Restrict en todas las relaciones 1:N." },
-                    { title: "Mapeo de Excepciones RFC 7807 (Fase 1)", desc: "Ya definieron muy bien HTTP 409 para duplicados y bloqueo de stock negativo; asegurar que ExceptionMiddleware mapee explícitamente KeyNotFoundException (404), InvalidOperationException (400) y ConflictException (409) bajo application/problem+json." }
+                    { title: "Mapear Excepciones Estándar .NET y Cuidar Detalle 500 en Middleware (Fase 1)", desc: "Su ExceptionMiddleware mapea muy bien excepciones custom (NotFoundException, BusinessRuleException, ConflictException). Como buena práctica para cumplir al 100% la rúbrica de Fase 1, añadir también el mapeo explícito de KeyNotFoundException (404) e InvalidOperationException (400), y evitar exponer exception.ToString() incluso en desarrollo cuando se requiera validar ocultamiento estricto de trazas." },
+                    { title: "Modo de Lectura Histórico Controlado para Materiales Desactivados (Fase 2)", desc: "Excelente autocrítica en sus respuestas de defensa: al tener HasQueryFilter(!IsDeleted) global, una consulta histórica con Include(Material) oculta consumos de materiales desactivados. Implementar un método específico de lectura histórica con .IgnoreQueryFilters() únicamente para reportes/órdenes cerradas, manteniendo el filtro global activo en las vistas operativas." },
+                    { title: "Concurrencia Optimista en Stock y Evidencias Gráficas (Fase 2)", desc: "Ya tienen 13 configuraciones Fluent API ejemplares con precisión (18,2)/(18,3), CatalogSeed y .AsNoTracking(). Para reforzar la doble barrera en salidas concurrentes, considerar un token de concurrencia (xmin/RowVersion) en Material y adjuntar capturas de pgAdmin/Swagger en el README." }
                 ],
                 obsPhase345: [
                     { title: "Prevención de IDOR/BOLA en el Rol Técnico (Fase 3)", desc: "Su matriz indica acertadamente que el Técnico registra consumo 'Solo en órdenes asignadas'. Asegurarse de validar esto en Core.Application comparando el UserId del JWT contra TechnicianId de la Orden (devolviendo 403 Forbidden si intenta consumir en una orden ajena)." },
@@ -667,25 +792,43 @@
                 ],
                 rosterStatus: "Equipo 3 (2) en Listado Oficial",
                 badgeColor: "from-teal-600 to-emerald-700",
-                statusTag: "Excelente Alineación 5 Fases",
+                statusTag: "F1–F2 Sólidas (Merge F2 a main pendiente)",
                 statusTagClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700",
                 icon: "home",
-                scores: { f1: 86, f2: 84, f3: 85, f4: 84, f5: 80 },
-                totalScore: 84,
-                summary: "Propuesta muy completa y estructurada exactamente bajo las 5 fases de la asignatura (incluyendo tabla de entregables F1–F5, Docker y CI/CD). Modela contratos, cuadrillas, flujo de estados de órdenes, 4 KPIs cuantitativos y branding institucional propio.",
-                matrixF1: "Falta modelar entidades de Inventario/Cuadrilla M:N",
-                matrixF2: "Contempla Fluent API, Soft Delete y Seeding; falta presupuesto en BD",
-                matrixF3: "3 roles + 403 claros; validar cruce de horarios y cuadrilla",
+                repoUrl: "https://github.com/reiunet/NexoHogar/tree/implementacion-fase2",
+                repoAccessible: true,
+                defenseStatus: "Defensa 04/12 + Auditado (rama implementacion-fase2)",
+                f1Score: 76,
+                f2Score: 75,
+                f1Breakdown: [
+                    { name: "Arquitectura Onion & Regla de Dependencia", pts: 25, max: 25, note: "4 proyectos separados en .NET 10; Core.Domain 100% puro. Respuestas de defensa explican con claridad la inversión de dependencias y separación de Infrastructure." },
+                    { name: "Modelado de Entidades Base", pts: 14, max: 15, note: "BaseEntity con Id (Guid), CreatedAt UTC e IsDeleted; 5 entidades núcleo (Cliente, Contrato, Cuadrilla, OrdenServicio, Tecnico). Faltan entidades de inventario/materiales." },
+                    { name: "ExceptionMiddleware RFC 7807", pts: 28, max: 30, note: "Captura KeyNotFoundException (404), InvalidOperationException (400) y 500 sin stack trace; en la defensa proponen acertadamente excepciones de dominio (409/404/400) separadas de fallos de BD (+2 pts ajuste)." },
+                    { name: "Repositorio GitHub & Documentación", pts: 9, max: 10, note: "Commits descriptivos, .gitignore limpio y respuestas argumentadas sólidas (+2 pts ajuste); pendiente unificar ramas en main." }
+                ],
+                f2Breakdown: [
+                    { name: "Fluent API & Reglas de Persistencia", pts: 28, max: 30, note: "5 configuraciones IEntityTypeConfiguration<T> con HasPrecision(18,2) en BudgetAmount, índices únicos, DeleteBehavior.Restrict en Contrato/Orden y HasQueryFilter(!IsDeleted)." },
+                    { name: "DbContext & Migraciones Versionadas", pts: 18, max: 20, note: "NexoHogarDbContext con ApplyConfigurationsFromAssembly y migración InitialCreate en la rama implementacion-fase2 (pendiente hacer merge hacia main)." },
+                    { name: "Siembra de Datos Representativa", pts: 15, max: 15, note: "Data Seeding completo con HasData en las 5 configuraciones (Cliente, Contrato, Cuadrilla, OrdenServicio y Tecnico)." },
+                    { name: "Repositorios & AsNoTracking()", pts: 14, max: 15, note: "ClienteRepository y TecnicoRepository usan .AsNoTracking() y soft delete (IsDeleted = true); falta agregar repositorios para Contrato, Cuadrilla y OrdenServicio." }
+                ],
+                defenseSummary: "Fase 2 implementada en la rama origin/implementacion-fase2 (5 configuraciones Fluent API, BudgetAmount (18,2), Restrict, HasQueryFilter, HasData, migración InitialCreate y .AsNoTracking()). Sumado a sus respuestas argumentadas de defensa (+4 pts en F1), obtiene 76/80 en F1 y 75/80 en F2; solo debe hacer merge de implementacion-fase2 a main.",
+                scores: { f1: 95, f2: 94, f3: 85, f4: 84, f5: 80 },
+                totalScore: 88,
+                summary: "Propuesta muy completa y estructurada exactamente bajo las 5 fases de la asignatura. En la rama implementacion-fase2 ya materializó Fluent API, HasQueryFilter, Restrict, migración InitialCreate, Data Seeding en 5 entidades y .AsNoTracking().",
+                matrixF1: "Onion .NET 10 puro, BaseEntity UTC, RFC 7807 y 5 entidades núcleo",
+                matrixF2: "5 Fluent API (18,2), Restrict, HasData, InitialCreate y AsNoTracking (en rama F2)",
+                matrixF3: "3 roles + 403 diseñados; validar cruce de horarios y cuadrilla",
                 matrixF4F5: "Plan completo hasta Docker/CI-CD; cubrir reglas con xUnit",
                 strengths: [
-                    "Alineación total con el cronograma de la materia: desglosa entregables técnicos reales para las Fases 1, 2, 3, 4 y 5 (incluyendo Nginx y GitHub Actions).",
-                    "Reglas de negocio de alto valor corporativo: vigencia de contrato obligatoria, compatibilidad de especialidades por cuadrilla, detección de solapamiento de horarios de técnicos y prohibición de eliminación física con relaciones activas.",
-                    "Excelente acotamiento del MVP (posponiendo geolocalización para versiones futuras) y 4 KPIs con umbrales precisos (<30 días contratos, >85% ocupación, <90% cumplimiento)."
+                    "Fase 1 y Fase 2 implementadas limpiamente en GitHub (rama implementacion-fase2): Core.Domain 100% puro, BaseEntity (Guid, CreatedAt UTC, IsDeleted), 5 configuraciones Fluent API con HasQueryFilter(!IsDeleted), HasData y migración InitialCreate.",
+                    "Respuestas argumentadas de defensa muy sólidas sobre inversión de dependencias, separación de excepciones de dominio (TecnicoNoDisponibleException / OrdenServicioNoEncontradaException) y arquitectura extensible.",
+                    "Excelente acotamiento del MVP y 4 KPIs cuantitativos con umbrales precisos (<30 días contratos, >85% ocupación, <90% cumplimiento)."
                 ],
                 obsPhase12: [
-                    { title: "Completar el Modelado de Entidades de Inventario y M:N (Fase 1)", desc: "En la sección 'Modelado de entidades Núcleo' listan 5 entidades (Cliente, Contrato, Técnico, Cuadrilla, Orden de Servicio), pero omiten las entidades de Inventario/Recursos (Material, Equipo/Herramienta, ConsumoOrden) y la relación CuadrillaTecnico. Deben incorporarlas en Core.Domain desde Fase 1 para sostener la regla de disponibilidad y el KPI 9.3." },
-                    { title: "Campos Financieros y Fluent API para KPIs (Fase 2)", desc: "El KPI 9.3 evalúa cuando el costo de materiales supera 'el presupuesto establecido'. Asegurar que OrdenServicio (o Contrato) incluya el campo BudgetAmount mapeado con HasPrecision(18,2) en Fluent API, junto con HasQueryFilter(!IsDeleted) y DeleteBehavior.Restrict." },
-                    { title: "Validación Atómica de Stock y Horarios (Fase 1–2)", desc: "Al cerrar o ejecutar una orden de servicio, validar en Core.Application que el consumo de materiales no genere stock negativo y que las herramientas asignadas cambien de estado ('Disponible' -> 'En Uso') de forma transaccional." }
+                    { title: "Integrar Rama implementacion-fase2 hacia main (Git Flow)", desc: "Toda la implementación de Fase 2 (NexoHogarDbContext, configuraciones Fluent API, migración InitialCreate y repositorios) se encuentra en la rama implementacion-fase2 mientras main conserva solo Fase 1. Realizar un Pull Request / merge hacia main para consolidar la entrega oficial." },
+                    { title: "Completar Repositorios Restantes y Estandarizar ProblemDetails (Fase 1–2)", desc: "Ya cuentan con ClienteRepository y TecnicoRepository aplicando .AsNoTracking() y soft delete; extender el mismo patrón a Contrato, Cuadrilla y OrdenServicio. En ExceptionMiddleware, migrar el objeto anónimo a ProblemDetails estándar incluyendo traceId y Type URI, y eliminar los archivos plantilla Class1.cs residuales." },
+                    { title: "Ampliar Entidades de Inventario/Materiales y Reglas de Negocio (Fase 1–2)", desc: "Incorporar las entidades de Inventario/Recursos (Material, Herramienta, ConsumoOrden) y materializar en Core.Application las excepciones específicas propuestas en su defensa (409 Conflict para técnico ocupado o contrato vencido, 400 para stock insuficiente)." }
                 ],
                 obsPhase345: [
                     { title: "Regla de Choque de Horarios y Autorización por Cuadrilla (Fase 3)", desc: "Implementar con FluentValidation + servicio de dominio la detección matemática de solapamiento horario (FechaInicio < FinExistente && FechaFin > InicioExistente) y restringir a nivel de servicio que el rol Técnico solo reporte avances en órdenes de su cuadrilla asignada (403 en otras)." },
@@ -704,25 +847,43 @@
                 ],
                 rosterStatus: "Equipo 4 (2) en Listado Oficial",
                 badgeColor: "from-indigo-600 to-blue-700",
-                statusTag: "Arquitectura Ejemplar F1–F5",
+                statusTag: "Aprobado — Corregir EF en Application",
                 statusTagClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700",
                 icon: "bus",
-                scores: { f1: 92, f2: 90, f3: 88, f4: 84, f5: 85 },
-                totalScore: 88,
+                repoUrl: "https://github.com/kelwuincarrillo013-stack/SITP-San-Crist-bal",
+                repoAccessible: true,
+                defenseStatus: "Defensa 04/12 + Auditado en GitHub",
+                f1Score: 71,
+                f2Score: 76,
+                f1Breakdown: [
+                    { name: "Arquitectura Onion & Regla de Dependencia", pts: 20, max: 25, note: "Core.Domain 100% puro, pero Core.Application.csproj referencia directamente a Microsoft.EntityFrameworkCore 10.0.0 (acoplamiento de infraestructura)." },
+                    { name: "Modelado de Entidades Base", pts: 15, max: 15, note: "BaseEntity con Id (Guid), CreatedAtUtc e IsDeleted; 14 archivos de dominio completos." },
+                    { name: "ExceptionMiddleware RFC 7807", pts: 28, max: 30, note: "Captura ValidationException (400), KeyNotFoundException (404), InvalidOperationException (400) y 500 ocultando stack trace con application/problem+json." },
+                    { name: "Repositorio GitHub & Documentación", pts: 8, max: 10, note: "PRs y commits descriptivos, .gitignore limpio y README extenso (27.9 KB); sin capturas gráficas en el repo." }
+                ],
+                f2Breakdown: [
+                    { name: "Fluent API & Reglas de Persistencia", pts: 28, max: 30, note: "8 configuraciones IEntityTypeConfiguration<T> con HasPrecision, IsUnique(), DeleteBehavior.Restrict y HasQueryFilter(!IsDeleted)." },
+                    { name: "DbContext & Migraciones Versionadas", pts: 18, max: 20, note: "ApplicationDbContext con ApplyConfigurationsFromAssembly y migración InitialCreate; se sugiere desacoplar EF Core de Core.Application." },
+                    { name: "Siembra de Datos Representativa", pts: 15, max: 15, note: "Excelente uso de UseSeeding/UseAsyncSeeding con rutas reales (T01-PARAMILLO, A03-TARIBA, C02-CONCORDIA)." },
+                    { name: "Repositorios & AsNoTracking()", pts: 15, max: 15, note: "EfRepository.QueryNoTracking() y uso extensivo de .AsNoTracking() en servicios + borrado lógico." }
+                ],
+                defenseSummary: "En la defensa del 04/12 recibió buena valoración por su exposición clara y avance hasta Fase 3. La auditoría de código confirma excelente Fase 2 (.AsNoTracking y UseSeeding), con la observación técnica de retirar la referencia a EF Core de Core.Application.csproj.",
+                scores: { f1: 89, f2: 95, f3: 88, f4: 84, f5: 60 },
+                totalScore: 86,
                 summary: "Propuesta arquitectónicamente muy madura para planificación de rutas y paraderos en San Cristóbal sin dependencia de GPS vehicular. Cubre explícitamente Fases 1–5 (.NET 10, Onion, BaseEntity, RFC 7807, EF Core 10, Fluent API, Soft Delete, Restrict, .AsNoTracking(), JWT/RBAC, 4 KPIs con umbral/decisión y Docker/CI-CD) con flujo E2E detallado.",
-                matrixF1: "Sólido: Onion, BaseEntity, RFC 7807 y 4 reglas bloqueantes",
-                matrixF2: "Fluent API, índices únicos, Restrict, Soft Delete y Seeding",
-                matrixF3: "Matriz RBAC completa (403); reforzar anti-IDOR/rate-limit",
-                matrixF4F5: "KPIs accionables + Docker/CI-CD; aclarar cálculo MAPE sin GPS",
+                matrixF1: "Core.Domain puro y RFC 7807 sólido; retirar EF Core de Core.Application",
+                matrixF2: "8 Fluent API, Restrict, Soft Delete, UseSeeding real y AsNoTracking",
+                matrixF3: "Matriz RBAC y JWT implementados; reforzar anti-IDOR/rate-limit",
+                matrixF4F5: "KPIs accionables + Docker; falta suite completa de pruebas xUnit",
                 strengths: [
-                    "Cobertura técnica integral de las 5 Fases: define explícitamente BaseEntity (Guid, CreatedAtUtc, IsDeleted), Fluent API, HasQueryFilter(!IsDeleted), DeleteBehavior.Restrict, .AsNoTracking(), JWT/FluentValidation y Docker Multi-stage (<120 MB).",
-                    "Excelentes reglas de negocio bloqueantes y trazabilidad E2E: prohibición de activar rutas con < 2 tramos o saltos de secuencia, rechazo de magnitudes <= 0 y demostración concreta de bloqueo 400 RFC 7807 ante intento de borrado de paradero con tramos activos.",
-                    "4 KPIs bien formulados con métrica, umbral y decisión automatizada (ej. Semáforo de Congestión Vial que penaliza la ruta en el enrutador)."
+                    "Cobertura técnica sobresaliente en código: 14 archivos en Core.Domain puro, ExceptionMiddleware RFC 7807 completo (ValidationException, 404, 400, 500 ocultando stack trace) y 8 configuraciones Fluent API con Restrict y HasQueryFilter.",
+                    "Uso moderno de .UseSeeding() / .UseAsyncSeeding() en ApplicationDbContext con rutas reales de San Cristóbal (T01-PARAMILLO, A03-TARIBA, C02-CONCORDIA) y uso extensivo de .AsNoTracking() en servicios.",
+                    "Excelente defensa oral del 04/12 y documentación extensa en README.md (27.9 KB) con historial de PRs y commits."
                 ],
                 obsPhase12: [
-                    { title: "Aclarar Semántica de 'Activa' vs. 'IsDeleted' y Tarifa de Transbordo (Fase 1–2)", desc: "RutaTransporte tiene 'Activa: bool' e 'IsDeleted: bool', pero BusStop solo usa 'IsDeleted'. Definir en Core.Domain la diferencia entre suspensión operativa temporal (Activa=false) y borrado lógico definitivo (IsDeleted=true). Además, en el Paso 3 explican el cálculo de tiempo (22 * 1.35 = 30 min), pero falta la fórmula exacta de CostoTotalTarifa cuando el viaje involucra 1 transbordo (¿suma directa o tarifa integrada con descuento?)." },
-                    { title: "Auditoría de Reportes Comunitarios y Fuente Real del KPI MAPE (Fase 2)", desc: "IncidenciaVial no incluye campo ReportedByUserId ni timestamps de verificación/resolución; añadirlos para trazabilidad RBAC. Por otro lado, como el sistema no usa GPS en unidades, deben especificar que el 'tiempo real' para el KPI 2 (MAPE) se obtendrá del timestamp CompletedAtUtc registrado por el pasajero al finalizar su TripPlan (evitando un KPI incalculable)." },
-                    { title: "Pulido Formal del Documento y Versión de C# (Fase 1)", desc: "Agregar portada formal con cédulas y corregir erratas menores de formato: la tabla de Fase 1 indica 'C# 13' cuando .NET 10 emplea C# 14, y en los Pasos 2–4 quedaron etiquetas Markdown sin renderizar (###, ```json, $$\\text{...}$$)." }
+                    { title: "Desacoplar Microsoft.EntityFrameworkCore de Core.Application (Fase 1 — Regla de Dependencia)", desc: "Aunque Core.Domain está 100% puro, Core.Application.csproj referencia directamente Microsoft.EntityFrameworkCore 10.0.0 para usar .AsNoTracking() e Include() en servicios. Para respetar estrictamente la Arquitectura Onion, encapsular esas proyecciones/consultas dentro de interfaces de repositorio en Core.Application e implementarlas en Infrastructure." },
+                    { title: "Aclarar Semántica de 'Activa' vs. 'IsDeleted' y Tarifa de Transbordo (Fase 1–2)", desc: "Definir en Core.Domain la diferencia entre suspensión operativa temporal (Activa = false) y borrado lógico definitivo (IsDeleted = true). Además, documentar la fórmula exacta de CostoTotalTarifa en transbordos y cómo se registra CompletedAtUtc del pasajero para calcular el KPI MAPE sin GPS." },
+                    { title: "Añadir Evidencias de Pruebas y Capturas en el Repositorio (Fase 2)", desc: "En la defensa se observó la necesidad de pruebas más completas: incorporar capturas de Swagger/Postman (RFC 7807) y pgAdmin/DBeaver en docs/ para respaldar visualmente los flujos ya implementados." }
                 ],
                 obsPhase345: [
                     { title: "Anti-IDOR en TripPlan y Control Anti-Spam en Incidencias (Fase 3)", desc: "Validar en Core.Application que un Passenger solo pueda cambiar estado o consultar detalle de sus propios PlanificacionViaje (UsuarioId == currentUser.Id -> 403 Forbidden si intenta acceder a otro) y limitar reportes duplicados en estado Reportada sobre la misma ruta." },
@@ -738,9 +899,17 @@
                 authors: ["William Eduardo Contreras Olivar (V-15.858.775)"],
                 rosterStatus: "Individual en Listado Oficial",
                 badgeColor: "from-slate-600 to-slate-800",
-                statusTag: "Requiere Ampliación Técnica",
+                statusTag: "No Presentó Defensa (04/12)",
                 statusTagClass: "bg-rose-100 text-rose-800 dark:bg-rose-950/80 dark:text-rose-300 border border-rose-300 dark:border-rose-700",
                 icon: "wrench",
+                repoUrl: null,
+                repoAccessible: false,
+                defenseStatus: "No presentó defensa (04/12)",
+                f1Score: null,
+                f2Score: null,
+                f1Breakdown: [],
+                f2Breakdown: [],
+                defenseSummary: "El estudiante no presentó defensa el 04/12 ni entregó repositorio en GitHub. Se mantiene únicamente el diagnóstico preliminar de su documento de propuesta.",
                 scores: { f1: 35, f2: 20, f3: 25, f4: 45, f5: 10 },
                 totalScore: 28,
                 summary: "Borrador inicial de 1 página enfocado en técnicos que visualizan tickets asignados (asignado -> en progreso -> en espera -> cerrado), adjuntan soportes al cliente y generan presupuestos (borrador -> validado -> aceptado -> rechazado).",
@@ -772,25 +941,43 @@
                 authors: ["Douglas Alejandro Aliendres Moreno (V-31.123.065)"],
                 rosterStatus: "Individual en Listado Oficial",
                 badgeColor: "from-amber-700 to-amber-900",
-                statusTag: "Muy Sólida — Acotar Alcance",
-                statusTagClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700",
+                statusTag: "Buena Base — Commit Único & SetNull",
+                statusTagClass: "bg-amber-100 text-amber-800 dark:bg-amber-950/80 dark:text-amber-300 border border-amber-300 dark:border-amber-700",
                 icon: "droplets",
-                scores: { f1: 82, f2: 65, f3: 45, f4: 92, f5: 40 },
-                totalScore: 69,
+                repoUrl: "https://github.com/alejomm05/sigmo-unet",
+                repoAccessible: true,
+                defenseStatus: "Defensa 04/12 + Auditado en GitHub",
+                f1Score: 75,
+                f2Score: 70,
+                f1Breakdown: [
+                    { name: "Arquitectura Onion & Regla de Dependencia", pts: 25, max: 25, note: "4 capas + SIGMO.Tests.Unit en .NET 10; SIGMO.Core.Domain 100% puro. En defensa sustenta correctamente extensión sobre modificación (Strategy en Core.Application)." },
+                    { name: "Modelado de Entidades Base", pts: 15, max: 15, note: "BaseEntity : ITenantEntity con Id (Guid), CreatedAt UTC, IsDeleted y FarmId; 19 archivos de dominio + tests xUnit." },
+                    { name: "ExceptionMiddleware RFC 7807", pts: 30, max: 30, note: "Mapea excepciones de dominio (SanitaryWithhold, InsufficientStock), Validation, 404, 400 y 500 ocultando stack trace + tests unitarios y evidencia de pruebas curl (+2 pts ajuste)." },
+                    { name: "Repositorio GitHub & Documentación", pts: 5, max: 10, note: "README detallado (14 KB), .gitignore limpio y documento formal de respuestas (+1 pt), aunque el repo mantiene un único commit monolítico (9c1a5b4)." }
+                ],
+                f2Breakdown: [
+                    { name: "Fluent API & Reglas de Persistencia", pts: 26, max: 30, note: "8 configuraciones con HasPrecision, IsUnique() y HasQueryFilter multi-tenant; en defensa explica con precisión las limitaciones de OnModelCreating e Include(). Aún usa DeleteBehavior.SetNull en varias FK (+2 pts ajuste)." },
+                    { name: "DbContext & Migraciones Versionadas", pts: 19, max: 20, note: "ApplicationDbContext con ApplyConfigurationsFromAssembly, interceptor Soft Delete, variable _currentFarmId y migración InitialCreate (+1 pt ajuste)." },
+                    { name: "Siembra de Datos Representativa", pts: 12, max: 15, note: "DbInitializer.SeedAsync presente en Infrastructure/Seed, condicionado a bandera Seed:Enabled." },
+                    { name: "Repositorios & AsNoTracking()", pts: 13, max: 15, note: "AsNoTracking() en Repository, CowRepository y MilkingRecordRepository (+1 pt por defensa técnica de HasQueryFilter); falta historial incremental en Git." }
+                ],
+                defenseSummary: "En la defensa y respuestas escritas (+ajuste positivo) demuestra excelente dominio técnico de EF Core (limitaciones de OnModelCreating en HasQueryFilter, filtrado en Include y patrón Strategy). En GitHub persiste la observación de commit único monolítico y DeleteBehavior.SetNull.",
+                scores: { f1: 90, f2: 83, f3: 45, f4: 92, f5: 40 },
+                totalScore: 76,
                 summary: "Propuesta de alto nivel con branding completo (modo claro/oscuro 'Ordeño Madrugador AM'), arquitectura Onion en .NET 10 + React 18, separación MVP (ordeño manual) vs. Escalamiento (ordeño mecánico/CIP) y 11 KPIs con fórmulas matemáticas, umbrales y alertas visuales.",
-                matrixF1: "Excelente dominio; falta aislar Multi-Tenant y RFC 7807",
-                matrixF2: "Falta detallar Fluent API, Restrict y Soft Delete",
-                matrixF3: "No especifica roles RBAC ni claims JWT de Finca",
-                matrixF4F5: "KPIs sobresalientes; acotar a MVP y sumar Docker/xUnit",
+                matrixF1: "Onion puro, Multi-Tenant, RFC 7807 + xUnit; 1 commit monolítico",
+                matrixF2: "Fluent API + HasQueryFilter; cambiar SetNull a Restrict y .Remove()",
+                matrixF3: "Definir roles RBAC y claims JWT de Finca (anti-BOLA)",
+                matrixF4F5: "KPIs sobresalientes + tests iniciales; sumar Docker y commits claros",
                 strengths: [
-                    "Identidad visual y UX de nivel profesional: paleta 60-30-10 justificada para lectura bajo luz solar directa y Modo Oscuro de ordeño madrugador.",
-                    "KPIs formulados con rigor matemático (fórmula en Core.Application, propósito de negocio y alerta visual en UI, ej. ocupación de tanque > 85% y pulso cada 48h de sal mineral).",
-                    "Separación estratégica en Fase MVP (Ordeño Manual) vs. Escalamiento (Ordeño Mecánico y lavado CIP)."
+                    "Excelente implementación de Fase 1 en SIGMO: Core.Domain 100% puro, BaseEntity multi-tenant (FarmId, CreatedAt UTC, IsDeleted), ExceptionMiddleware RFC 7807 y proyecto SIGMO.Tests.Unit con pruebas en xUnit.",
+                    "Respuestas de defensa muy sólidas técnicamente: explica las limitaciones de OnModelCreating con HasQueryFilter, filtrado condicional en Include() y patrón Strategy para extender sin romper Onion.",
+                    "Identidad visual profesional y 11 KPIs formulados con rigor matemático."
                 ],
                 obsPhase12: [
-                    { title: "Aislamiento Multi-Tenant y Excepciones de Retiro Antibiótico (Fase 1)", desc: "Al declararse Multi-Tenant, BaseEntity o una interfaz ITenantEntity debe incluir FarmId desde Core.Domain. Además, formalizar en ExceptionMiddleware (RFC 7807) las reglas críticas de negocio: lanzar InvalidOperationException (400) si se intenta registrar leche al tanque desde una vaca con IsMilkWithheld = true (retiro antibiótico) o si un tratamiento médico intenta descontar más stock del disponible." },
-                    { title: "Fluent API, Claves Compuestas y Borrado Lógico Multi-Tenant (Fase 2)", desc: "El documento no detalla las configuraciones de Infrastructure: debe definir IEntityTypeConfiguration<T>, índices únicos compuestos por finca (ej. FarmId + Arete/RFID), precisión decimal(18,2) en costos/litros, DeleteBehavior.Restrict y Soft Delete (IsDeleted) combinado con HasQueryFilter global (!IsDeleted && TenantId)." },
-                    { title: "Data Seeding Calibrado y .AsNoTracking() (Fase 2)", desc: "Para demostrar sus KPIs en el Dashboard (sal cada 48h, limpieza cada 15d, potreros 'Ready' vs. 'Overdue'), deberá sembrar un Data Seeding con fechas relativas a DateTime.UtcNow y usar .AsNoTracking() en los cálculos agregados." }
+                    { title: "Trazabilidad Incremental en GitHub (Fase 1 y Fase 2)", desc: "El repositorio presenta un único commit monolítico (9c1a5b4) sin historial incremental entre Fase 1 y Fase 2. Como buena práctica de ingeniería de software, realizar commits pequeños y descriptivos por cada funcionalidad/migración y adjuntar capturas de ejecución en Swagger/pgAdmin." },
+                    { title: "Cambiar DeleteBehavior.SetNull por Restrict y Evitar .Remove() en Repository (Fase 2)", desc: "Aunque ApplicationDbContext intercepta EntityState.Deleted en SaveChanges para aplicar Soft Delete, Repository.cs llama directamente a .Remove(entity) y CowConfiguration/MilkingRecordConfiguration usan DeleteBehavior.SetNull en relaciones clave. Para garantizar doble candado en PostgreSQL, reemplazar SetNull por DeleteBehavior.Restrict en relaciones críticas y exponer un método explícito SoftDelete() en el repositorio." },
+                    { title: "Habilitar Data Seeding por Defecto en Entorno de Desarrollo (Fase 2)", desc: "DbInitializer.SeedAsync está bien estructurado, pero depende de Seed:Enabled en configuración. Asegurar que en appsettings.Development.json esté activo y siembre datos calibrados (vacas en retiro sanitario, potreros Ready/Overdue) para demostrar los KPIs inmediatamente al levantar la API." }
                 ],
                 obsPhase345: [
                     { title: "Definición de Roles RBAC y Prevención BOLA en Multi-Tenant (Fase 3)", desc: "La propuesta omite los roles de usuario. Definir al menos: AdminFinca (Propietario), Ordeñador/Capataz y Veterinario, con matriz de códigos 403 Forbidden e inyección del FarmId dentro de los Claims del JWT para impedir que un usuario consulte datos de otra finca." },
@@ -806,25 +993,43 @@
                 authors: ["Jhon Alfredo Rico García (V-18.564.692)"],
                 rosterStatus: "Individual en Listado Oficial",
                 badgeColor: "from-cyan-600 to-blue-700",
-                statusTag: "Buen Dominio — Falta Stack Técnico",
-                statusTagClass: "bg-amber-100 text-amber-800 dark:bg-amber-950/80 dark:text-amber-300 border border-amber-300 dark:border-amber-700",
+                statusTag: "F1–F2 Sólidas (Repo Auditado)",
+                statusTagClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700",
                 icon: "fish",
-                scores: { f1: 45, f2: 40, f3: 30, f4: 80, f5: 10 },
-                totalScore: 42,
+                repoUrl: "https://github.com/jhonRico/AQUABI",
+                repoAccessible: true,
+                defenseStatus: "Defensa 04/12 + Auditado en GitHub",
+                f1Score: 78,
+                f2Score: 77,
+                f1Breakdown: [
+                    { name: "Arquitectura Onion & Regla de Dependencia", pts: 25, max: 25, note: "4 proyectos separados en .NET 10; Core.Domain 100% puro. Sustenta con claridad en defensa qué capa absorbe cambios de regla vs. cambio de motor BD." },
+                    { name: "Modelado de Entidades Base", pts: 15, max: 15, note: "BaseEntity con Id (Guid), CreatedAt UTC e IsDeleted (MarkAsDeleted); 7 entidades del dominio." },
+                    { name: "ExceptionMiddleware RFC 7807", pts: 29, max: 30, note: "GlobalExceptionMiddleware mapea 404, 400 y 500 ocultando stack trace en application/problem+json + traceId; argumentación clara sobre seguridad en 500 (+2 pts ajuste)." },
+                    { name: "Repositorio GitHub & Documentación", pts: 9, max: 10, note: "6 commits claros, .gitignore limpio, README (6.2 KB) y PDF de respuestas argumentadas con evidencias de código (+1 pt ajuste)." }
+                ],
+                f2Breakdown: [
+                    { name: "Fluent API & Reglas de Persistencia", pts: 29, max: 30, note: "6 configuraciones IEntityTypeConfiguration<T> con HasPrecision(18,2)/(18,3), IsUnique(), DeleteBehavior.Restrict y HasQueryFilter(!IsDeleted) (+1 pt ajuste)." },
+                    { name: "DbContext & Migraciones Versionadas", pts: 20, max: 20, note: "AQUABIDbContext con ApplyConfigurationsFromAssembly y 3 migraciones incrementales (InitialCreate, AddCategorias, SeedDatosIniciales)." },
+                    { name: "Siembra de Datos Representativa", pts: 14, max: 15, note: "HasData en CategoriaConfiguration y ProductoConfiguration versionado en migración." },
+                    { name: "Repositorios & AsNoTracking()", pts: 14, max: 15, note: "ProductoRepository usa .AsNoTracking() y justifica con precisión el uso puntual de IgnoreQueryFilters() solo en ObtenerPorSkuAsync y nunca en GET /productos (+2 pts ajuste)." }
+                ],
+                defenseSummary: "La auditoría directa del repositorio AQUABI junto con sus respuestas argumentadas de defensa (+ajuste positivo) confirman cumplimiento riguroso de Onion, 3 migraciones limpias, Restrict, precisión (18,3) para kg y criterio sólido sobre HasQueryFilter vs. IgnoreQueryFilters.",
+                scores: { f1: 94, f2: 93, f3: 30, f4: 80, f5: 20 },
+                totalScore: 73,
                 summary: "Sistema de gestión comercial por kilogramo para pescadería/congelados. Destaca por incluir un módulo específico de 'Demanda no atendida' (ventas perdidas por falta de stock) y un mockup de tablero con 4 KPIs y recomendaciones automáticas.",
-                matrixF1: "Regla FEFO y kg claros; falta stack .NET/Onion/RFC 7807",
-                matrixF2: "Falta Fluent API, índices únicos y Soft Delete en mermas",
-                matrixF3: "Solo menciona Administrador; falta matriz RBAC y JWT",
+                matrixF1: "Onion .NET 10 puro, BaseEntity UTC, RFC 7807 (añadir Type URI)",
+                matrixF2: "6 Fluent API (18,3)/(18,2), Restrict, 3 migraciones, HasData y AsNoTracking",
+                matrixF3: "Solo menciona Administrador; ampliar matriz RBAC (403) y JWT",
                 matrixF4F5: "Excelentes KPIs y mockup; falta xUnit/Moq y Docker",
                 strengths: [
-                    "Caso de negocio realista y muy bien acotado: venta por kilogramo, compras por lote y manejo explícito de mermas por deterioro.",
-                    "Aporte diferencial valioso: módulo de 'Demanda no atendida' para cuantificar ventas perdidas y calibrar pedidos a proveedores.",
-                    "Excelente prototipo visual de Dashboard con metas numéricas (<5% por vencer, <1% deterioro, <=5% demanda no atendida, >=8 días cobertura) y recomendaciones accionables."
+                    "Implementación limpia y ordenada de Fase 1 y Fase 2 en GitHub: Core.Domain 100% puro, BaseEntity con MarkAsDeleted(), 6 configuraciones Fluent API con precisión (18,3) para kilogramos y DeleteBehavior.Restrict en todas las relaciones.",
+                    "3 migraciones incrementales versionadas en Git (InitialCreate, AddCategorias, SeedDatosIniciales) con HasData representativo y uso correcto de .AsNoTracking() en ProductoRepository.",
+                    "Respuestas argumentadas de defensa muy claras sobre separación de capas, uso controlado de IgnoreQueryFilters() solo en ObtenerPorSkuAsync y seguridad en errores 500."
                 ],
                 obsPhase12: [
-                    { title: "Especificación Obligatoria del Stack y Arquitectura Onion (Fase 1)", desc: "El documento no menciona en ningún apartado las tecnologías obligatorias de la asignatura (.NET 10, C# 14, Onion Architecture, PostgreSQL 15, React 18). Debe alinear formalmente su diseño a las 4 capas y documentar el ExceptionMiddleware bajo RFC 7807." },
-                    { title: "Validación de Stock en Kilogramos y Algoritmo FEFO (Fase 1)", desc: "Al vender por kilogramos en múltiples lotes de un mismo producto (ej. Salmón), debe implementar en Core.Domain la validación estricta de stock total y descuento FEFO (First-Expired, First-Out), bloqueando automáticamente con HTTP 400 (InvalidOperationException) cualquier venta sobre lotes ya vencidos o dados de baja." },
-                    { title: "Fluent API, Precisión Decimal y Borrado Lógico de Lotes (Fase 2)", desc: "Definir explícitamente las entidades y sus relaciones con DeleteBehavior.Restrict, precisión (18,2) para montos y (18,3) para kilogramos, índice único en SKU y Código de Lote, y Borrado Lógico (IsDeleted + HasQueryFilter): un lote dado de baja por deterioro NO se elimina físicamente de PostgreSQL, pasa a estado 'Dado de Baja' o genera un registro de Merma auditable." }
+                    { title: "Extender Repositorios con .AsNoTracking() a Compras, Lotes y Proveedores (Fase 2)", desc: "Actualmente ProductoRepository implementa .AsNoTracking() y ProductoService utiliza MarkAsDeleted(), pero falta completar los repositorios y servicios de Compra, DetalleCompra, Lote y Proveedor aplicando el mismo patrón de lectura sin seguimiento y borrado lógico." },
+                    { title: "Completar Campo Type URI en GlobalExceptionMiddleware y Regla FEFO (Fase 1)", desc: "GlobalExceptionMiddleware responde correctamente application/problem+json con status, title, detail, instance y traceId; añadir la propiedad Type (URI del código HTTP) para cumplimiento estricto de RFC 7807, e implementar en Core.Domain la validación FEFO (bloquear venta de lotes vencidos con BusinessRuleException -> 400)." },
+                    { title: "Incorporar Evidencias Gráficas en el README.md (Fase 1–2)", desc: "El README explica bien la compilación y migraciones; sumar capturas de Postman/Swagger mostrando el JSON RFC 7807 y de pgAdmin/DBeaver verificando tablas, índices únicos y datos sembrados." }
                 ],
                 obsPhase345: [
                     { title: "Roles RBAC más allá del Administrador (Fase 3)", desc: "El módulo 1 solo menciona al 'Administrador'. Para cumplir con RBAC y pruebas de código 403 Forbidden, debe separar al menos: Administrador (compras, proveedores, bajas y KPIs financieros) y Vendedor/Despachador (registro de ventas y demanda no atendida, bloqueado con 403 en bajas o costos)." },
@@ -840,25 +1045,43 @@
                 authors: ["Alejandra Antonela Patiño Blanco (V-31.098.348) ⚠️ Sin portada"],
                 rosterStatus: "Individual en Listado (Sin Portada)",
                 badgeColor: "from-purple-600 to-fuchsia-700",
-                statusTag: "⚠️ Añadir Portada + Corregir Stack",
-                statusTagClass: "bg-rose-100 text-rose-800 dark:bg-rose-950/80 dark:text-rose-300 border border-rose-300 dark:border-rose-700",
+                statusTag: "F1 Sólida — Falta Seeding/Repos F2",
+                statusTagClass: "bg-amber-100 text-amber-800 dark:bg-amber-950/80 dark:text-amber-300 border border-amber-300 dark:border-amber-700",
                 icon: "package-check",
-                scores: { f1: 68, f2: 60, f3: 55, f4: 50, f5: 15 },
-                totalScore: 53,
+                repoUrl: "https://github.com/AlexAnalist/Zero-Stock",
+                repoAccessible: true,
+                defenseStatus: "Defensa 04/12 + Auditado (Repo Privado)",
+                f1Score: 75,
+                f2Score: 38,
+                f1Breakdown: [
+                    { name: "Arquitectura Onion & Regla de Dependencia", pts: 25, max: 25, note: "4 proyectos separados en .NET 10 (Core.Domain, Core.Application, Infrastructure, Presentation.API); Core.Domain 100% puro." },
+                    { name: "Modelado de Entidades Base", pts: 14, max: 15, note: "BaseEntity con Id (Guid) y CreatedAt (DateTime.UtcNow) + 7 entidades de dominio; falta IsDeleted para borrado lógico." },
+                    { name: "ExceptionMiddleware RFC 7807", pts: 28, max: 30, note: "Captura KeyNotFoundException (404), InvalidOperationException (400) y 500 ocultando stack trace en application/problem+json; sin Type URI ni traceId." },
+                    { name: "Repositorio GitHub & Documentación", pts: 8, max: 10, note: ".gitignore completo (sin bin/obj) y README.md (4.6 KB); repositorio privado (requirió invitación) y sin capturas de Postman/Swagger." }
+                ],
+                f2Breakdown: [
+                    { name: "Fluent API & Reglas de Persistencia", pts: 20, max: 30, note: "6 IEntityTypeConfiguration<T> con numeric(18,2)/(12,2) e índices únicos; usa DeleteBehavior.Cascade en Pedido/EntregaPedido en lugar de Restrict y sin HasQueryFilter(!IsDeleted)." },
+                    { name: "DbContext & Migraciones Versionadas", pts: 18, max: 20, note: "ZeroStockDbContext con ApplyConfigurationsFromAssembly y migración InitialCreate." },
+                    { name: "Siembra de Datos Representativa", pts: 0, max: 15, note: "No tiene Data Seeding (HasData ni Seeder) implementado en el repositorio." },
+                    { name: "Repositorios & AsNoTracking()", pts: 0, max: 15, note: "Sin repositorios ni consultas de lectura con .AsNoTracking() (solo PruebasExcepcionesController de Fase 1)." }
+                ],
+                defenseSummary: "En la defensa del 04/12 destacó por su expresión oral, aunque se observó omisión de .AsNoTracking() y pocas excepciones. La auditoría del repositorio (descargado vía invitación) confirma Fase 1 sólida (75/80), pero Fase 2 incompleta (38/80): falta Data Seeding, repositorios con .AsNoTracking(), borrado lógico y reemplazar DeleteBehavior.Cascade por Restrict.",
+                scores: { f1: 94, f2: 48, f3: 55, f4: 50, f5: 15 },
+                totalScore: 58,
                 summary: "Propuesta individual de intermediación de importación sin inventario en vitrina (caso Librería) presentada por Patiño Blanco Alejandra Antonela. Modela abonos del 50%, consolidación en lotes, cross-docking, devoluciones a 3 semanas y 5 roles, pero fue entregada sin portada ni datos de identificación y propone persistencia híbrida SQL + NoSQL innecesaria.",
-                matrixF1: "Buen flujo 50/50; falta portada formal y validar cupo/volumetría",
-                matrixF2: "⚠️ Riesgo: NoSQL innecesario; consolidar en PostgreSQL",
+                matrixF1: "Onion .NET 10 puro y RFC 7807; falta IsDeleted y Type/traceId",
+                matrixF2: "6 Fluent API (numeric 18,2); falta Seeding, AsNoTracking y cambiar Cascade a Restrict",
                 matrixF3: "5 roles declarados; falta matriz 403 y FluentValidation",
-                matrixF4F5: "KPIs muy genéricos; cita MCP sin justificar; sin Docker",
+                matrixF4F5: "KPIs por adaptar al modelo 50/50; falta xUnit y Docker",
                 strengths: [
-                    "Premisa operativa coherente (Cero Stock / trazabilidad 1 a 1) con manejo realista de casos borde (pedidos no realizables con reembolso a 3 semanas y demoras aduaneras).",
-                    "Identifica 3 reglas estrictas de unicidad clave (ISBN, Cédula del cliente y Número de Guía).",
-                    "Incorpora correctamente los conceptos de Fase 1 (validación en backend) y Fase 2 (Fluent API sin ensuciar Core.Domain + Soft Delete)."
+                    "Fase 1 bien estructurada en el repositorio: 4 proyectos desacoplados en .NET 10, Core.Domain 100% puro (7 entidades del modelo bajo pedido), ExceptionMiddleware RFC 7807 (404, 400, 500 ocultando stack trace) y .gitignore limpio.",
+                    "Consolidó correctamente la persistencia en PostgreSQL 15 con 6 clases IEntityTypeConfiguration<T>, índices únicos y migración InitialCreate.",
+                    "Buena claridad y seguridad al exponer durante la defensa oral del 04/12."
                 ],
                 obsPhase12: [
-                    { title: "Indispensable — Agregar Portada Formal con Datos de Identificación", desc: "El documento fue entregado sin portada institucional ni identificación (no indica el nombre completo de Patiño Blanco Alejandra Antonela, C.I. V-31.098.348, asignatura ni fecha). Crear una portada oficial es indispensable para cualquier entrega académica, además de personalizar el texto y evitar copiar frases literales de la guía de clase sin aterrizar sus propias clases y endpoints." },
-                    { title: "Validación de Capacidad, Cupos y Liquidación 50% + 50% (Fase 1)", desc: "Aunque opere bajo 'Cero Stock', sí existen límites físicos y financieros que deben validarse en Core.Domain (RFC 7807 / 400): (1) no asignar paquetes si la bodega supera su % de volumetría horizontal, (2) no emitir guía nacional si SaldoPendiente > 0, y (3) validar el plazo de 3 semanas antes de aprobar un reembolso." },
-                    { title: "Alerta Arquitectónica — Eliminar NoSQL Innecesario (Fase 2)", desc: "Propone 'PostgreSQL 15 + NoSQL para catálogo, banners y bitácoras'. Mantener dos motores de BD en un proyecto de 5 semanas complica migraciones, transacciones y Docker Compose sin beneficio real. Consolidar 100% en PostgreSQL 15 (usando jsonb en EF Core 10 si requiere bitácoras flexibles) con Fluent API, Restrict y Soft Delete." }
+                    { title: "Completar Repositorios con .AsNoTracking() y Data Seeding (Fase 2 — Prioritario)", desc: "Actualmente Core.Application y Presentation.API solo contienen el controlador/servicio de prueba de excepciones de Fase 1. Es indispensable implementar los repositorios de dominio usando .AsNoTracking() en todas las consultas de lectura (GET) y agregar Data Seeding representativo (mínimo 2 categorías/lotes y 4+ artículos/pedidos calibrados) en ZeroStockDbContext." },
+                    { title: "Reemplazar DeleteBehavior.Cascade por Restrict e Implementar Borrado Lógico (Fase 2)", desc: "En PedidoConfiguration y EntregaPedidoConfiguration se configuró DeleteBehavior.Cascade; cambiarlo a DeleteBehavior.Restrict para proteger la integridad financiera e histórica. Además, agregar IsDeleted (bool) y DeletedAt (DateTime?) en BaseEntity junto con HasQueryFilter(e => !e.IsDeleted) en las configuraciones Fluent API." },
+                    { title: "Enriquecer ExceptionMiddleware, Visibilidad del Repo y Reglas 50/50 (Fase 1)", desc: "Agregar Type URI y traceId en ExceptionMiddleware, adjuntar capturas de Swagger/Postman y pgAdmin en el README, e implementar las validaciones de dominio en Core.Application (cupo de bodega, liquidación 50%+50% antes de guía). Además, mantener acceso público o del docente al repo y formalizar portada en entregas documentales." }
                 ],
                 obsPhase345: [
                     { title: "Concretar Matriz RBAC y Reglas FluentValidation (Fase 3)", desc: "Tiene 5 roles (Propietario, Administrativo, Operacional, Marketing, Cliente), lo cual es ambicioso para un desarrollo individual. Detallar qué operaciones devuelven 403 Forbidden entre Operacional, Marketing y Administrativo, y validar que el Cliente solo vea sus propias órdenes (anti-IDOR)." },
@@ -891,6 +1114,7 @@
             lucide.createIcons();
             initTheme();
             renderPhaseMaturityBars();
+            renderDefenseScoresTable();
             renderOverviewProposalsGrid();
             renderRosterTable();
             initRosterSearch();
@@ -996,6 +1220,47 @@
             `).join('');
         }
 
+        // Render Defense Scores Table (Overview - Base 80 Pts F1 & F2)
+        function formatScoreBadge(score) {
+            if (score === null || score === undefined) {
+                return `<span class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400">Omitido (Sin Defensa)</span>`;
+            }
+            const cls = score >= 68
+                ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700'
+                : score >= 48
+                    ? 'bg-amber-100 text-amber-800 dark:bg-amber-950/80 dark:text-amber-300 border border-amber-300 dark:border-amber-700'
+                    : 'bg-rose-100 text-rose-800 dark:bg-rose-950/80 dark:text-rose-300 border border-rose-300 dark:border-rose-700';
+            return `<span class="px-2.5 py-1 rounded-lg text-xs font-mono font-black ${cls}">${score} / 80</span>`;
+        }
+
+        function renderDefenseScoresTable() {
+            const tbody = document.getElementById('defense-scores-tbody');
+            if (!tbody) return;
+            tbody.innerHTML = proposalsData.map(p => `
+                <tr class="hover:bg-slate-50/80 dark:hover:bg-slate-900/50 transition">
+                    <td class="p-3.5">
+                        <button onclick="goToProposal(${p.id})" class="text-left group">
+                            <span class="block text-[10px] font-mono uppercase text-slate-400">${p.shortName} &bull; ${p.defenseStatus}</span>
+                            <span class="font-bold text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition">${p.title}</span>
+                        </button>
+                    </td>
+                    <td class="p-3.5 text-center whitespace-nowrap">${formatScoreBadge(p.f1Score)}</td>
+                    <td class="p-3.5 text-center whitespace-nowrap">${formatScoreBadge(p.f2Score)}</td>
+                    <td class="p-3.5 text-slate-600 dark:text-slate-300 leading-relaxed max-w-md">${p.defenseSummary}</td>
+                    <td class="p-3.5 text-right whitespace-nowrap no-print">
+                        ${p.repoUrl
+                            ? `<a href="${p.repoUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1 px-2.5 py-1.5 rounded-lg text-[11px] font-bold ${p.repoAccessible ? 'bg-slate-900 text-white dark:bg-emerald-500 dark:text-slate-950' : 'bg-rose-100 text-rose-700 dark:bg-rose-950/70 dark:text-rose-300'} hover:opacity-90 transition">
+                                <i data-lucide="github" class="w-3.5 h-3.5"></i>
+                                <span>${p.repoAccessible ? 'Ver Repo' : 'Repo Privado'}</span>
+                               </a>`
+                            : `<span class="text-[11px] text-slate-400 italic">Sin entrega</span>`
+                        }
+                    </td>
+                </tr>
+            `).join('');
+            lucide.createIcons();
+        }
+
         // Render Overview Cards
         function renderOverviewProposalsGrid() {
             const container = document.getElementById('overview-proposals-grid');
@@ -1004,7 +1269,10 @@
                     <div class="space-y-2.5">
                         <div class="flex items-center justify-between gap-2">
                             <span class="px-2.5 py-0.5 rounded-lg text-[11px] font-extrabold bg-gradient-to-r ${p.badgeColor} text-white uppercase">${p.shortName}</span>
-                            <span class="text-xs font-mono font-black ${p.totalScore >= 75 ? 'text-emerald-600 dark:text-emerald-400' : p.totalScore >= 50 ? 'text-amber-600 dark:text-amber-400' : 'text-rose-600 dark:text-rose-400'}">${p.totalScore}/100</span>
+                            <div class="flex items-center space-x-1 text-[11px] font-mono font-black">
+                                <span class="px-1.5 py-0.5 rounded bg-blue-50 dark:bg-blue-950/70 text-blue-700 dark:text-blue-300">F1: ${p.f1Score !== null ? p.f1Score + '/80' : 'N/P'}</span>
+                                <span class="px-1.5 py-0.5 rounded bg-teal-50 dark:bg-teal-950/70 text-teal-700 dark:text-teal-300">F2: ${p.f2Score !== null ? p.f2Score + '/80' : 'N/P'}</span>
+                            </div>
                         </div>
                         <h3 class="font-bold text-slate-900 dark:text-white text-sm leading-snug">${p.title}</h3>
                         <p class="text-xs text-slate-600 dark:text-slate-400 line-clamp-2">${p.summary}</p>
@@ -1051,24 +1319,39 @@
             });
 
             tbody.innerHTML = filtered.map(s => {
-                const statusBadge = s.status === 'delivered'
-                    ? `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700">Entregó</span>`
-                    : s.status === 'pending'
-                        ? `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-rose-100 text-rose-800 dark:bg-rose-950/80 dark:text-rose-300 border border-rose-300 dark:border-rose-700">Sin Reportar</span>`
-                        : `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-sky-100 text-sky-800 dark:bg-sky-950/80 dark:text-sky-300 border border-sky-300 dark:border-sky-700">Fuera de Lista</span>`;
+                const prop = s.proposalId ? proposalsData.find(p => p.id === s.proposalId) : null;
+                const f1Def = prop && prop.f1Score !== null ? prop.f1Score : 0;
+                const f2Def = prop && prop.f2Score !== null ? prop.f2Score : 0;
+                const f1Total = s.f1Quiz + f1Def;
+                const f2Total = s.f2Quiz + f2Def;
+                const parcial1 = ((f1Total + f2Total) / 2).toFixed(1);
+                const parcialCls = parseFloat(parcial1) >= 75
+                    ? 'text-emerald-700 dark:text-emerald-300 bg-emerald-50/80 dark:bg-emerald-950/40'
+                    : parseFloat(parcial1) >= 50
+                        ? 'text-amber-700 dark:text-amber-300 bg-amber-50/80 dark:bg-amber-950/40'
+                        : 'text-rose-700 dark:text-rose-300 bg-rose-50/80 dark:bg-rose-950/40';
+
+                const groupBadge = s.proposalId
+                    ? `<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200">${s.proposalName}</span>`
+                    : `<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-rose-100 text-rose-800 dark:bg-rose-950/80 dark:text-rose-300">Sin Grupo</span>`;
 
                 return `
                     <tr class="hover:bg-slate-50/80 dark:hover:bg-slate-900/50 transition">
-                        <td class="p-3.5 text-center font-mono font-bold text-slate-500">${s.num}</td>
-                        <td class="p-3.5 font-mono text-slate-700 dark:text-slate-300">${s.cedula}</td>
-                        <td class="p-3.5 font-bold text-slate-900 dark:text-white">${s.name}</td>
-                        <td class="p-3.5">${statusBadge}</td>
-                        <td class="p-3.5 text-slate-600 dark:text-slate-400 font-medium">${s.modality}</td>
-                        <td class="p-3.5 text-slate-700 dark:text-slate-300">${s.proposalName}</td>
-                        <td class="p-3.5 text-right no-print">
+                        <td class="p-3 text-center font-mono font-bold text-slate-500">${s.num}</td>
+                        <td class="p-3 font-mono text-slate-700 dark:text-slate-300 whitespace-nowrap">${s.cedula}</td>
+                        <td class="p-3 font-bold text-slate-900 dark:text-white">${s.name}</td>
+                        <td class="p-3 whitespace-nowrap">${groupBadge}</td>
+                        <td class="p-3 text-center font-mono text-slate-700 dark:text-slate-300">${s.f1Quiz > 0 ? s.f1Quiz : '—'}</td>
+                        <td class="p-3 text-center font-mono text-slate-700 dark:text-slate-300">${prop && prop.f1Score !== null ? f1Def : '—'}</td>
+                        <td class="p-3 text-center font-mono font-black text-blue-700 dark:text-blue-300 bg-blue-50/40 dark:bg-blue-950/20">${f1Total}</td>
+                        <td class="p-3 text-center font-mono text-slate-700 dark:text-slate-300">${s.f2Quiz > 0 ? s.f2Quiz : '—'}</td>
+                        <td class="p-3 text-center font-mono text-slate-700 dark:text-slate-300">${prop && prop.f2Score !== null ? f2Def : '—'}</td>
+                        <td class="p-3 text-center font-mono font-black text-teal-700 dark:text-teal-300 bg-teal-50/40 dark:bg-teal-950/20">${f2Total}</td>
+                        <td class="p-3 text-center font-mono font-black text-sm ${parcialCls}">${parcial1}</td>
+                        <td class="p-3 text-right no-print whitespace-nowrap">
                             ${s.proposalId
-                                ? `<button onclick="goToProposal(${s.proposalId})" class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-emerald-500 hover:text-white text-[11px] font-bold transition">Ver Análisis</button>`
-                                : `<span class="text-[11px] text-slate-400 italic">Requiere reporte</span>`
+                                ? `<button onclick="goToProposal(${s.proposalId})" class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-emerald-500 hover:text-white text-[11px] font-bold transition">Ver Equipo</button>`
+                                : `<span class="text-[11px] text-slate-400 italic">Sin grupo</span>`
                             }
                         </td>
                     </tr>
@@ -1097,7 +1380,7 @@
                             <i data-lucide="${p.icon}" class="w-3.5 h-3.5"></i>
                             <span>P${p.id}</span>
                         </span>
-                        <span class="font-mono">${p.totalScore}%</span>
+                        <span class="font-mono text-[10px]">${p.f1Score !== null ? `${p.f1Score}/${p.f2Score}` : 'N/P'}</span>
                     </div>
                     <span class="text-xs font-bold leading-tight truncate w-full">${shortTabTitles[p.id] || p.shortName}</span>
                 </button>
@@ -1145,11 +1428,20 @@
                                 </div>
                             </div>
 
-                            <div class="flex items-center space-x-4 shrink-0">
-                                <div class="text-center p-4 rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-700">
-                                    <span class="text-[10px] uppercase font-bold text-slate-500 block">Madurez F1–F5</span>
-                                    <span class="text-3xl font-black font-mono ${p.totalScore >= 75 ? 'text-emerald-600 dark:text-emerald-400' : p.totalScore >= 50 ? 'text-amber-600 dark:text-amber-400' : 'text-rose-600 dark:text-rose-400'}">${p.totalScore}%</span>
+                            <div class="flex flex-wrap items-center gap-3 shrink-0">
+                                <div class="text-center px-4 py-3 rounded-2xl bg-blue-50/80 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800">
+                                    <span class="text-[10px] uppercase font-bold text-blue-600 dark:text-blue-400 block">Fase 1 (Base 80)</span>
+                                    <span class="text-2xl font-black font-mono text-blue-700 dark:text-blue-300">${p.f1Score !== null ? p.f1Score + '<span class="text-xs opacity-70">/80</span>' : 'N/P'}</span>
                                 </div>
+                                <div class="text-center px-4 py-3 rounded-2xl bg-teal-50/80 dark:bg-teal-950/40 border border-teal-200 dark:border-teal-800">
+                                    <span class="text-[10px] uppercase font-bold text-teal-600 dark:text-teal-400 block">Fase 2 (Base 80)</span>
+                                    <span class="text-2xl font-black font-mono text-teal-700 dark:text-teal-300">${p.f2Score !== null ? p.f2Score + '<span class="text-xs opacity-70">/80</span>' : 'N/P'}</span>
+                                </div>
+                                ${p.repoUrl ? `
+                                <a href="${p.repoUrl}" target="_blank" rel="noopener noreferrer" class="no-print px-4 py-3 rounded-2xl ${p.repoAccessible ? 'bg-slate-800 text-white dark:bg-slate-700' : 'bg-rose-100 text-rose-700 dark:bg-rose-950 dark:text-rose-300'} font-bold text-xs flex items-center space-x-1.5 hover:opacity-90 transition">
+                                    <i data-lucide="github" class="w-4 h-4"></i>
+                                    <span>${p.repoAccessible ? 'GitHub' : 'Repo Privado'}</span>
+                                </a>` : ''}
                                 <button onclick="copyProposalFeedback(${p.id})" class="no-print px-4 py-3 rounded-2xl bg-slate-900 dark:bg-emerald-500 text-white dark:text-slate-950 font-bold text-xs flex items-center space-x-1.5 hover:opacity-90 transition">
                                     <i data-lucide="copy" class="w-4 h-4"></i>
                                     <span id="copy-prop-btn-${p.id}">Copiar Observaciones</span>
@@ -1174,6 +1466,76 @@
                                     </div>
                                 </div>
                             `).join('')}
+                        </div>
+                    </div>
+
+                    <!-- Evaluación Oficial Defensa 04/12 & Auditoría GitHub (Base 80 Pts F1 y F2) -->
+                    <div class="rounded-3xl glass-card p-6 sm:p-8 border border-slate-200/80 dark:border-slate-800 space-y-5">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200/70 dark:border-slate-800 pb-4">
+                            <div>
+                                <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white flex items-center space-x-2">
+                                    <i data-lucide="clipboard-check" class="w-5 h-5 text-emerald-500"></i>
+                                    <span>Auditoría Objetiva GitHub &amp; Defensa 04/12 (${p.defenseStatus})</span>
+                                </h3>
+                                <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">${p.defenseSummary}</p>
+                            </div>
+                        </div>
+
+                        ${p.f1Breakdown && p.f1Breakdown.length ? `
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                            <!-- Desglose Fase 1 (80 pts) -->
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between">
+                                    <h4 class="text-sm font-extrabold text-blue-700 dark:text-blue-300">Fase 1: Arquitectura Base &amp; RFC 7807</h4>
+                                    <span class="text-sm font-mono font-black px-2.5 py-0.5 rounded-lg bg-blue-100 dark:bg-blue-950 text-blue-800 dark:text-blue-300">${p.f1Score} / 80 pts</span>
+                                </div>
+                                ${p.f1Breakdown.map(c => `
+                                    <div class="p-3 rounded-2xl bg-slate-100/70 dark:bg-slate-900/60 border border-slate-200/60 dark:border-slate-800 space-y-1">
+                                        <div class="flex justify-between text-xs font-bold text-slate-800 dark:text-slate-200">
+                                            <span>${c.name}</span>
+                                            <span class="font-mono text-blue-600 dark:text-blue-400">${c.pts} / ${c.max}</span>
+                                        </div>
+                                        <p class="text-[11px] text-slate-600 dark:text-slate-400 leading-relaxed">${c.note}</p>
+                                    </div>
+                                `).join('')}
+                            </div>
+
+                            <!-- Desglose Fase 2 (80 pts) -->
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between">
+                                    <h4 class="text-sm font-extrabold text-teal-700 dark:text-teal-300">Fase 2: EF Core 10, Fluent API &amp; Seeding</h4>
+                                    <span class="text-sm font-mono font-black px-2.5 py-0.5 rounded-lg bg-teal-100 dark:bg-teal-950 text-teal-800 dark:text-teal-300">${p.f2Score} / 80 pts</span>
+                                </div>
+                                ${p.f2Breakdown.map(c => `
+                                    <div class="p-3 rounded-2xl bg-slate-100/70 dark:bg-slate-900/60 border border-slate-200/60 dark:border-slate-800 space-y-1">
+                                        <div class="flex justify-between text-xs font-bold text-slate-800 dark:text-slate-200">
+                                            <span>${c.name}</span>
+                                            <span class="font-mono text-teal-600 dark:text-teal-400">${c.pts} / ${c.max}</span>
+                                        </div>
+                                        <p class="text-[11px] text-slate-600 dark:text-slate-400 leading-relaxed">${c.note}</p>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </div>
+                        ` : `
+                        <div class="p-4 rounded-2xl bg-rose-50/70 dark:bg-rose-950/30 border border-rose-200 dark:border-rose-800 text-xs text-rose-800 dark:text-rose-300">
+                            Este equipo no presentó defensa el 04/12 ni entregó repositorio en GitHub para evaluación de Fase 1 y Fase 2.
+                        </div>
+                        `}
+                    </div>
+
+                    <!-- Meta Obligatoria para la Defensa del 11 de Diciembre -->
+                    <div class="rounded-3xl p-5 sm:p-6 bg-indigo-50/90 dark:bg-indigo-950/35 border border-indigo-300/80 dark:border-indigo-700/60 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div class="flex items-start space-x-3.5">
+                            <div class="p-2.5 rounded-2xl bg-indigo-500/20 text-indigo-700 dark:text-indigo-300 shrink-0">
+                                <i data-lucide="calendar-clock" class="w-5 h-5"></i>
+                            </div>
+                            <div class="space-y-1 text-xs">
+                                <h4 class="font-extrabold text-indigo-950 dark:text-indigo-100 text-sm">Meta para la Defensa del Viernes 11 de Diciembre (Fase 3 + Correcciones F1–F2)</h4>
+                                <p class="text-indigo-900 dark:text-indigo-200/90 leading-relaxed">
+                                    Para esta defensa se evaluará: <strong>(1) Autenticación JWT Bearer + matriz RBAC (401/403)</strong>, <strong>(2) al menos dos (2) interfaces visuales</strong> para demostrar la autenticación (Login + vista/panel por rol), y <strong>(3) subsanación de las observaciones de Fase 1 y Fase 2</strong> listadas abajo.
+                                </p>
+                            </div>
                         </div>
                     </div>
 
@@ -1243,9 +1605,12 @@
         function copyProposalFeedback(id) {
             const p = proposalsData.find(item => item.id === id);
             const text = [
-                `📋 RETROALIMENTACIÓN TÉCNICA — ${p.title.toUpperCase()}`,
+                `📋 EVALUACIÓN & RETROALIMENTACIÓN TÉCNICA — ${p.title.toUpperCase()}`,
                 `Autores: ${p.authors.join(', ')}`,
-                `Madurez de Propuesta (Fases 1–5): ${p.totalScore}/100 (${p.statusTag})`,
+                `Repositorio: ${p.repoUrl || 'Sin entrega'}`,
+                `Fase 1 (Arquitectura Onion & RFC 7807): ${p.f1Score !== null ? p.f1Score + '/80 pts' : 'No presentó defensa (04/12)'}`,
+                `Fase 2 (EF Core 10, Fluent API & Seeding): ${p.f2Score !== null ? p.f2Score + '/80 pts' : 'No presentó defensa (04/12)'}`,
+                `Diagnóstico Defensa 04/12 & GitHub: ${p.defenseSummary}`,
                 ``,
                 `✅ FORTALEZAS:`,
                 ...p.strengths.map(s => `• ${s}`),
@@ -1267,18 +1632,28 @@
         }
 
         function copySummaryAnnouncement() {
-            const text = `📢 RESULTADOS DEL ANÁLISIS DE PROPUESTAS — PROGRAMA INTEGRADOR (REAP-PI)
+            const text = `📢 RESULTADOS DEFENSA FASE 1 Y FASE 2 (04/12/2026) — PROGRAMA INTEGRADOR (REAP-PI)
 Universidad Nacional Experimental del Táchira (UNET)
 Desarrollo de Aplicaciones Web (0423807T)
 
-📊 Resumen de Cobertura (Listado Oficial 23–24/11/2026):
-• Total estudiantes inscritos: 19
-• Con propuesta entregada: 14 (73.7% — 10 en equipo, 4 individuales)
-• Aún sin reportar grupo/propuesta: 5 (26.3%) — ¡Urgente conformar equipo y reportar!
-• Nota formal: Propuesta 8 (Cero Stock — Alejandra Patiño) entregada sin portada ni identificación formal (indispensable corregir). Todas las 8 propuestas corresponden a estudiantes del listado oficial.
-• Orden oficial: Equipos 1–4 según listado (1. Taxis, 2. Transformadores, 3. NexoHogar, 4. SITP San Cristóbal) seguidos por entregas individuales (5. Servicio, 6. SIGMO-UNET, 7. AQUABI, 8. Cero Stock).
+📊 Calificaciones Independientes (Base 80 Pts Fase 1 | Base 80 Pts Fase 2):
+• P1 (Sistema de Taxis): F1 78/80 | F2 76/80
+• P2 (Transformadores Wilfredo Pérez): F1 79/80 | F2 80/80
+• P3 (NexoHogar): F1 76/80 | F2 75/80 (en rama implementacion-fase2; hacer merge a main)
+• P4 (SITP San Cristóbal): F1 71/80 | F2 76/80
+• P5 (Empresa de Servicio): No presentó defensa (04/12)
+• P6 (SIGMO-UNET): F1 75/80 | F2 70/80
+• P7 (AQUABI): F1 78/80 | F2 77/80
+• P8 (Cero Stock): F1 75/80 | F2 38/80 (faltan Data Seeding, repositorios .AsNoTracking(), Soft Delete y usar Restrict en lugar de Cascade)
 
-Por favor revisen las observaciones técnicas constructivas por fases (F1–F5) asignadas a su proyecto en la plataforma REAP-PI:
+📅 PRÓXIMA DEFENSA — VIERNES 11 DE DICIEMBRE (FASE 3 + CORRECCIONES F1–F2):
+• Se evaluará Autenticación JWT + matriz RBAC (401/403) y al menos dos (2) interfaces visuales para demostrar la autenticación.
+• También se revisará la subsanación de las observaciones técnicas de Fase 1 y Fase 2 indicadas a cada equipo.
+
+⚠️ ESTUDIANTES SIN ENTREGA NI DEFENSA (04/12):
+Amaya Pino Maria Gabriela, Chacón Moncada Jesús, Contreras Olivar William (P5), Garrido Ruiz Jesus, Ocariz Lara Carlos y Sánchez Cotamo Manuel deben comunicarse con gramirezs@unet.edu.ve para coordinar, según caso justificado, su defensa diferida en modalidad virtual.
+
+Por favor revisen el desglose detallado por criterio, hallazgos de GitHub y observaciones técnicas en la plataforma REAP-PI:
 👉 https://gramirezsunet.github.io/desarrolloAplicacionesWeb/REAP-PI/`;
             navigator.clipboard.writeText(text).then(() => {
                 const el = document.getElementById('copy-summary-text');
@@ -1415,7 +1790,8 @@ KPIs: promedio de tickets atendidos por técnico, cantidad por tipo de ticket, p
                         <div class="font-medium text-slate-700 dark:text-slate-300">${p.authors.join('<br>')}</div>
                         <span class="text-[10px] font-bold text-slate-500">${p.rosterStatus}</span>
                     </td>
-                    <td class="p-4 text-center font-mono font-black text-base ${p.totalScore >= 75 ? 'text-emerald-600 dark:text-emerald-400' : p.totalScore >= 50 ? 'text-amber-600 dark:text-amber-400' : 'text-rose-600 dark:text-rose-400'}">${p.totalScore}%</td>
+                    <td class="p-4 text-center font-mono font-black text-sm text-blue-600 dark:text-blue-400">${p.f1Score !== null ? p.f1Score + '/80' : 'N/P'}</td>
+                    <td class="p-4 text-center font-mono font-black text-sm text-teal-600 dark:text-teal-400">${p.f2Score !== null ? p.f2Score + '/80' : 'N/P'}</td>
                     <td class="p-4 text-slate-600 dark:text-slate-400">${p.matrixF1}</td>
                     <td class="p-4 text-slate-600 dark:text-slate-400">${p.matrixF2}</td>
                     <td class="p-4 text-slate-600 dark:text-slate-400">${p.matrixF3}</td>
