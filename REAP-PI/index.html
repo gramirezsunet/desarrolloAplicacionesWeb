@@ -657,7 +657,7 @@
             { num: 9, cedula: "V24743880", name: "Garrido Ruiz Jesus Francisco", status: "pending", modality: "Sin Reportar", proposalId: null, proposalName: "Sin Grupo", f1Quiz: 20, f2Quiz: 0, inOfficialList: true },
             { num: 10, cedula: "V30651157", name: "Ocariz Lara Carlos Alejandro", status: "pending", modality: "Sin Reportar", proposalId: null, proposalName: "Sin Grupo", f1Quiz: 0, f2Quiz: 0, inOfficialList: true },
             { num: 11, cedula: "V31180408", name: "Omaña Colmenares Luis Alfonso", status: "delivered", modality: "Equipo 2 (3)", proposalId: 2, proposalName: "Transformadores", f1Quiz: 20, f2Quiz: 20, inOfficialList: true },
-            { num: 12, cedula: "V31098348", name: "Patiño Blanco Alejandra Antonela", status: "delivered", modality: "Individual", proposalId: 8, proposalName: "Cero Stock", f1Quiz: 20, f2Quiz: 20, inOfficialList: true },
+            { num: 12, cedula: "V31098348", name: "Patiño Blanco Alejandra Antonela", status: "delivered", modality: "Individual", proposalId: 8, proposalName: "Zero Stock", f1Quiz: 20, f2Quiz: 20, inOfficialList: true },
             { num: 13, cedula: "V31217796", name: "Perez Lobo Lahian Wilfredo", status: "delivered", modality: "Equipo 2 (3)", proposalId: 2, proposalName: "Transformadores", f1Quiz: 0, f2Quiz: 20, inOfficialList: true },
             { num: 14, cedula: "V18564692", name: "Rico G, Jhon A", status: "delivered", modality: "Individual", proposalId: 7, proposalName: "AQUABI", f1Quiz: 12, f2Quiz: 0, inOfficialList: true },
             { num: 15, cedula: "V28131712", name: "Sanchez Contreras Angel Gabriel", status: "delivered", modality: "Equipo 4 (2)", proposalId: 4, proposalName: "SITP San Cristóbal", f1Quiz: 20, f2Quiz: 0, inOfficialList: true },
@@ -1040,10 +1040,10 @@
             {
                 id: 8,
                 shortName: "Propuesta 8",
-                title: "Sistema Bajo Pedido (Cero Stock) — Librería",
-                subtitle: "Gestión Make-to-Order y Cross-Docking con abonos 50/50, lotes de importación y contingencias",
-                authors: ["Alejandra Antonela Patiño Blanco (V-31.098.348) ⚠️ Sin portada"],
-                rosterStatus: "Individual en Listado (Sin Portada)",
+                title: "Zero Stock (Sistema Bajo Pedido)",
+                subtitle: "API multi-negocio bajo demanda, preventa y lotes sin inventario estático en bodega",
+                authors: ["Alejandra Antonela Patiño Blanco (V-31.098.348)"],
+                rosterStatus: "Individual en Listado Oficial",
                 badgeColor: "from-purple-600 to-fuchsia-700",
                 statusTag: "F1 Sólida — Falta Seeding/Repos F2",
                 statusTagClass: "bg-amber-100 text-amber-800 dark:bg-amber-950/80 dark:text-amber-300 border border-amber-300 dark:border-amber-700",
@@ -1068,7 +1068,7 @@
                 defenseSummary: "En la defensa del 04/12 destacó por su expresión oral, aunque se observó omisión de .AsNoTracking() y pocas excepciones. La auditoría del repositorio (descargado vía invitación) confirma Fase 1 sólida (75/80), pero Fase 2 incompleta (38/80): falta Data Seeding, repositorios con .AsNoTracking(), borrado lógico y reemplazar DeleteBehavior.Cascade por Restrict.",
                 scores: { f1: 94, f2: 48, f3: 55, f4: 50, f5: 15 },
                 totalScore: 58,
-                summary: "Propuesta individual de intermediación de importación sin inventario en vitrina (caso Librería) presentada por Patiño Blanco Alejandra Antonela. Modela abonos del 50%, consolidación en lotes, cross-docking, devoluciones a 3 semanas y 5 roles, pero fue entregada sin portada ni datos de identificación y propone persistencia híbrida SQL + NoSQL innecesaria.",
+                summary: "API en .NET 10 y PostgreSQL 15 orientada a modelos bajo demanda (Zero-Stock). Modela Articulo, LoteOrden, Pedido, DetallePedido, EntregaPedido y RegistroPago con Fluent API y migración InitialCreate, pero aún no implementa repositorios de dominio, .AsNoTracking(), Data Seeding ni borrado lógico.",
                 matrixF1: "Onion .NET 10 puro y RFC 7807; falta IsDeleted y Type/traceId",
                 matrixF2: "6 Fluent API (numeric 18,2); falta Seeding, AsNoTracking y cambiar Cascade a Restrict",
                 matrixF3: "5 roles declarados; falta matriz 403 y FluentValidation",
@@ -1368,7 +1368,7 @@
             5: "Empresa Servicio",
             6: "SIGMO-UNET",
             7: "AQUABI",
-            8: "Cero Stock"
+            8: "Zero Stock"
         };
 
         function renderProposalTabs() {
