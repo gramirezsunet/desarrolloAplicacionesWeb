@@ -1051,13 +1051,13 @@
                 repoUrl: "https://github.com/AlexAnalist/Zero-Stock",
                 repoAccessible: true,
                 defenseStatus: "Defensa 04/12 + Auditado (Repo Privado)",
-                f1Score: 75,
+                f1Score: 78,
                 f2Score: 40,
                 f1Breakdown: [
-                    { name: "Arquitectura Onion & Regla de Dependencia", pts: 25, max: 25, note: "4 proyectos separados en .NET 10 (Core.Domain, Core.Application, Infrastructure, Presentation.API); Core.Domain 100% puro." },
+                    { name: "Arquitectura Onion & Regla de Dependencia", pts: 25, max: 25, note: "4 proyectos separados en .NET 10 (Core.Domain, Core.Application, Infrastructure, Presentation.API); Core.Domain 100% puro. Respuestas de defensa justifican adecuadamente el aislamiento del dominio y la separación Pedido/DetallePedido." },
                     { name: "Modelado de Entidades Base", pts: 14, max: 15, note: "BaseEntity con Id (Guid) y CreatedAt (DateTime.UtcNow) + 7 entidades de dominio; falta IsDeleted para borrado lógico." },
-                    { name: "ExceptionMiddleware RFC 7807", pts: 28, max: 30, note: "Captura KeyNotFoundException (404), InvalidOperationException (400) y 500 ocultando stack trace en application/problem+json; sin Type URI ni traceId." },
-                    { name: "Repositorio GitHub & Documentación", pts: 8, max: 10, note: ".gitignore completo (sin bin/obj) y README.md (4.6 KB); repositorio privado (requirió invitación) y sin capturas de Postman/Swagger." }
+                    { name: "ExceptionMiddleware RFC 7807", pts: 29, max: 30, note: "Captura KeyNotFoundException (404), InvalidOperationException (400) y 500 ocultando stack trace en application/problem+json, validado con matriz de 5 evidencias en Postman (puerto 5113) en su informe técnico; falta Type URI y traceId." },
+                    { name: "Repositorio GitHub & Documentación", pts: 10, max: 10, note: ".gitignore completo (sin bin/obj), README.md (4.6 KB) e Informe Técnico formal (03/12) con matriz y capturas de Postman. Nota importante: toda documentación y evidencias deben quedar también dentro del repositorio; idealmente público, aunque si se mantiene privado por fines comerciales, debe conservar al docente como invitado/colaborador durante toda la asignatura." }
                 ],
                 f2Breakdown: [
                     { name: "Fluent API & Reglas de Persistencia", pts: 22, max: 30, note: "6 IEntityTypeConfiguration<T> bien estructuradas con numeric(18,2)/(12,2) e índices únicos. Para mejorar: reemplazar DeleteBehavior.Cascade por DeleteBehavior.Restrict en PedidoConfiguration y EntregaPedidoConfiguration, e incorporar IsDeleted + HasQueryFilter(!IsDeleted)." },
@@ -1065,7 +1065,7 @@
                     { name: "Siembra de Datos Representativa", pts: 0, max: 15, note: "En la presentación se pudieron observar algunos datos representativos, pero no se documentaron ni subieron en el repositorio y es importante versionarlos. Para mejorar: agregar HasData en Fluent API o un Seeder con al menos 2 lotes y 4+ artículos/pedidos de prueba en Git." },
                     { name: "Repositorios & AsNoTracking()", pts: 0, max: 15, note: "En la presentación se observaron pruebas con datos representativos, pero los repositorios y el uso de .AsNoTracking() no quedaron documentados ni implementados en el repositorio y es importante subirlos. Para mejorar: crear repositorios de Pedido, Articulo y LoteOrden usando .AsNoTracking() en todos los GET y borrado lógico en los DELETE." }
                 ],
-                defenseSummary: "Respuestas a preguntas de defensa: NO enviadas. En la defensa del 04/12 destacó por su expresión oral, aunque se observó omisión de .AsNoTracking() y pocas excepciones. La auditoría confirma Fase 1 sólida (75/80) y Fase 2 en progreso (40/80). Para mejorar hacia la defensa del 11/12: implementar repositorios con .AsNoTracking() en consultas GET, agregar Data Seeding con HasData, añadir IsDeleted + HasQueryFilter(!IsDeleted) para borrado lógico y cambiar DeleteBehavior.Cascade por Restrict.",
+                defenseSummary: "Respuestas a preguntas de defensa e Informe Técnico (03/12): SÍ enviadas y ACEPTADAS (evidencias de Postman en puerto 5113 y respuestas acertadas sobre Core.Domain, DetallePedido y ExceptionMiddleware -> 78/80 en F1). En Fase 2 (40/80) debe completar repositorios con .AsNoTracking(), Data Seeding, IsDeleted + HasQueryFilter y cambiar Cascade por Restrict. Nota de repositorio: debe incluir toda la documentación/evidencias de cada fase dentro del repo; idealmente público, o si se mantiene privado por fines comerciales, conservar al docente como invitado y colaborador durante toda la asignatura.",
                 scores: { f1: 94, f2: 48, f3: 55, f4: 50, f5: 15 },
                 totalScore: 58,
                 summary: "API en .NET 10 y PostgreSQL 15 orientada a modelos bajo demanda (Zero-Stock). Modela Articulo, LoteOrden, Pedido, DetallePedido, EntregaPedido y RegistroPago con Fluent API y migración InitialCreate, pero aún no implementa repositorios de dominio, .AsNoTracking(), Data Seeding ni borrado lógico.",
@@ -1081,7 +1081,7 @@
                 obsPhase12: [
                     { title: "Cómo Implementar Soft Delete en una App Sin Stock (Fase 2)", desc: "Aunque Zero-Stock no maneje inventario en bodega, sí maneja catálogo de Artículos, Pedidos, LotesOrden y RegistrosPago cuya historia financiera NO debe borrarse físicamente. Pasos: (1) agregar 'public bool IsDeleted { get; protected set; }' y 'DateTime? DeletedAt' en BaseEntity con método MarcarEliminado(); (2) en ArticuloConfiguration, PedidoConfiguration y LoteOrdenConfiguration agregar 'builder.HasQueryFilter(e => !e.IsDeleted);'; (3) en los endpoints DELETE, llamar a MarcarEliminado() y SaveChangesAsync() (nunca _context.Remove()); y (4) cambiar DeleteBehavior.Cascade por Restrict en PedidoConfiguration y EntregaPedidoConfiguration." },
                     { title: "Cómo Implementar .AsNoTracking() y Data Seeding en Zero-Stock (Fase 2)", desc: "El uso de .AsNoTracking() aplica a TODA consulta de solo lectura (GET), independientemente de si hay stock o no, porque evita que EF Core rastree entidades en memoria. Crear repositorios en Infrastructure (ej. PedidoRepository, ArticuloRepository) donde todos los listados y consultas usen '_context.Pedidos.AsNoTracking().Include(p => p.Detalles)...' (y dejar tracking solo cuando vayas a modificar/pagar un pedido). Sumar Data Seeding (HasData) con al menos 2 lotes/categorías y 4+ artículos y pedidos de prueba." },
-                    { title: "Enriquecer ExceptionMiddleware y Reglas 50/50 (Fase 1)", desc: "Agregar Type URI y traceId en ExceptionMiddleware, adjuntar capturas de Swagger/Postman y pgAdmin en el README, e implementar las validaciones de dominio en Core.Application (cupo de bodega, liquidación 50%+50% antes de entrega)." }
+                    { title: "Repositorio Completo, Acceso del Docente y Reglas 50/50 (Fase 1)", desc: "Toda la información, capturas de Postman/Swagger, evidencias de PostgreSQL e informes solicitados para cada fase deben subirse dentro del mismo repositorio (ej. carpeta docs/ y README.md). Idealmente el repositorio debe ser público; sin embargo, si deseas conservarlo en privado por fines comerciales, es indispensable mantener al docente como invitado y colaborador durante toda la duración de la asignatura. Adicionalmente, agregar Type URI y traceId en ExceptionMiddleware e implementar las reglas 50%+50% en Core.Application." }
                 ],
                 obsPhase345: [
                     { title: "Concretar Matriz RBAC y Reglas FluentValidation (Fase 3)", desc: "Tiene 5 roles (Propietario, Administrativo, Operacional, Marketing, Cliente), lo cual es ambicioso para un desarrollo individual. Detallar qué operaciones devuelven 403 Forbidden entre Operacional, Marketing y Administrativo, y validar que el Cliente solo vea sus propias órdenes (anti-IDOR)." },
@@ -1651,7 +1651,7 @@ Desarrollo de Aplicaciones Web (0423807T)
 • P5 (Empresa de Servicio): No presentó defensa (04/12)
 • P6 (SIGMO-UNET): F1 75/80 | F2 70/80
 • P7 (AQUABI): F1 78/80 | F2 77/80
-• P8 (Zero Stock): F1 75/80 | F2 40/80 (faltan Data Seeding, repositorios .AsNoTracking(), Soft Delete y usar Restrict en lugar de Cascade)
+• P8 (Zero Stock): F1 78/80 | F2 40/80 (faltan Data Seeding, repositorios .AsNoTracking(), Soft Delete y usar Restrict en lugar de Cascade)
 
 📅 PRÓXIMA DEFENSA — VIERNES 11 DE DICIEMBRE (FASE 3 + CORRECCIONES F1–F2):
 • Se evaluará Autenticación JWT + matriz RBAC (401/403) y al menos dos (2) interfaces visuales para demostrar la autenticación.
